@@ -22,7 +22,7 @@ Reference:https://www.instructables.com/id/Lady-Buggy/
 
 Reference: https://www.instructables.com/id/BugBot/
 
-## 3)BEETLE BOT:
+## 3)BEETLE BUG BOT:
 ![](https://lh6.googleusercontent.com/proxy/yIYXJrrqWiHbQkQEjSyP3FqJGwBdi7CQeYp9eqQXXFMPSdYr35Hv5TbHWbDfXA2YJ9K46rxovl0xFK5KJ0wFQDiQfm6Lg_ApongL6mQdFUlftmYZ2i502TAx0rfnKAOCHmCvB4e5fm0XYyM71dj3whpI4-agpPFAAA=w1200-h630-p-k-no-nu)
 
  This design of bug bot is very efficient and also easier model to build.The main function of this model is "It senses the obstacles" but it doesn't uses electronic sensors like "obstacle detecting sensor" to sense the obstacles instead it uses SPDT switch to avoid obstacles by reversing the opposite motor to pivote and free itself.Main feature of this model is cross anteena,through obstacles like chair won't be difficult for the bug bot.But incase if it has the v antenna it would be more difficult for the bot to make it free for obstacles like chair leg.This cross antenna helps to assemble the parts easily and switch that are closer will help in making soldering easier.And this also a cost effective model.
