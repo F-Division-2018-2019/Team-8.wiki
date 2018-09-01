@@ -6,5 +6,5 @@ sl.no|questions to client|questions helps to designer|
 4|whether it should be easily transportable are not?|objective|
 5|how would you want to see the design ?|objective|
 6|at what distance it should sense?|constraints|
-7|how should the model run?|function|
+7|how should the model run?|objective|
 8|
