@@ -117,8 +117,13 @@ It is the part of bug body which act as grip for body.
 Infrared Obstacles sensor has builtin IR transmitted and IR receiver that sends out IR energy and looks for reflected IR energy to detect presence of any obstacle in front of the sensor module.the module has on board potentiometer that lets user adjust detection range.The has very good stable response even in ambient light or in dark ness
 
 ##  SOURCES:
-* Search through internet
-* youtube videos
+
+The sources are as follows
+* youtube 
+* teachers guidelines 
+* seniors guidelines
+* journals
+* online shops 
 * online sites
 * information about exiting products
 
