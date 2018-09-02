@@ -44,5 +44,13 @@ Reference: https://www.instructables.com/id/How-to-Build-a-Robot-The-BeetleBot-v
 
 Referance: https://www.instructables.com/id/Make-a-Solar-Powered-Bug-Robot/
 
+## DIY PROJECTS:
+* How to make simple bug bot
+* social media bug-bluetooth controlled
+* wifi enabled bug bot
+* solar bug bot
+* obstacle detecting bug bot
+
+
 
 
