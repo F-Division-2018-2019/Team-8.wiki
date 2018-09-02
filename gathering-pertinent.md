@@ -52,3 +52,41 @@ Slide switches are mechanical switches using a slider that moves or slides from 
 * Illuminated switches have integral lamp to indicate connection to an energized circuit
 * wiping contact
 * Time delay
+
+
+
+
+
+
+
+
+
+
+
+
+
+# 6|Gears:
+Gears are used for transmitting power from part of machine to another.If you connect two gears together and one has more teeth than other,second one has to turn round faster to keep up.This gear can be used for a bug model,as it will be helpful in moving the model.The main use of gear is to change the direction ,as the two gear mesh together ,the second one always turn in the opposite direction.So if the first one turns in clock wise another should turn in anti clock wise direction ,it can also increase the force.
+
+
+
+
+
+
+
+
+
+
+# 7|Micro USB extension cable:
+USB extension cable is usually used in connecting laptop or computer to other USB equipment and devices.It may include a digital camera , a scanner,a printer or may be another computer.A USB extension cable comes in different sizes and ranges.USB active extension cables contain electronics that regenerate the USB signal,it can be used in a regular USB cable in conjunction with an active cable as long as the regular cable is not more than 5 meters long. 
+
+
+
+
+
+
+
+
+
+
+
