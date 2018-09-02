@@ -1,4 +1,4 @@
-# MATERIALS REQUIRED
+
 # 1|Axle wheel .stl:
 * axle is pin or shaft on or with which wheels revolve,with fixed wheels,one of the basic single machines for amplifying force combined with the wheel,in its earlist form it was used for raising weights and water buckets from well.
 
