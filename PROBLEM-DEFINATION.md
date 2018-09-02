@@ -13,7 +13,7 @@ sl.no|questions to client|questions helps to designer|Answer to question|
 3|What should be the maximum weight of the ladybug?|constraint|less than 1 kg| 
 4|Whether it should be easily transportable are not?|objective|yes|
 5|How would you want to see the design ?|objective|look like lad bug|
-6|From what distance it should sense?|constraint|
+6|From what distance it should sense?|constraint|when a person is at 12 cm away from bot|
 7|How should the model to be operated?|Fuction|with the help of mobile|
 8|What type feature should be there in ladybug?|function|it should open its shell and wave the wing|
 9|When do you want to do this function?|function|when someone comes infront of it|
