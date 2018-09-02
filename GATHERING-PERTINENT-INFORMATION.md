@@ -3,8 +3,8 @@ Insects are the large group of animals which plays promienent role in maintainin
              And through this model by using the materials we wiil show the what actually the real lady bug does .
 * WHAT ARE LADY BUG?
 * lady bugs are the insects in which they are characterized by their oval shape body and with distinctive coloring.
-
-(![](https://www.pexels.com/photo/nature-insect-ladybug-bug-35805/)
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTt5-4O2vqoJKHwn9IwEHfhuEkk9xQlKb-q1_BDJBuRVF9ywlv6Hw)
+![](https://www.pexels.com/photo/nature-insect-ladybug-bug-35805/)
 
 # EXISTING SOLUTION FOR THE PROBLEM:
 ##  1)WIFI ENABLED LADY BUGGY:
@@ -36,3 +36,4 @@ Reference: https://www.instructables.com/id/How-to-Build-a-Robot-The-BeetleBot-v
    This model of bug bot is slight complicated deesign.it uses a solar energy as its power supply.in this model the designer has used the major componenets like Resistor(2.2 kilo ohm),capacitor(4700 micro farad)used to store the charge,2N3904 npn transistor,2N3906 pnp transistor,small solar cells,voltage trigger and vibration motor.In this model "solar engine" is the major part,which checks whether the capacitor is charged enough.when it is,it dumps all the power to the motor.then the motor starts to plusate due to this pusatory motion it starts moving.  
 
 Referance: https://www.instructables.com/id/Make-a-Solar-Powered-Bug-Robot/
+
