@@ -34,3 +34,5 @@ Reference: https://www.instructables.com/id/How-to-Build-a-Robot-The-BeetleBot-v
   ![](https://cdn.instructables.com/FXK/T3SG/JCGK702B/FXKT3SGJCGK702B.LARGE.jpg?auto=webp&width=350)
   
    This model of bug bot is slight complicated deesign.it uses a solar energy as its power supply.in this model the designer has used the major componenets like Resistor(2.2 kilo ohm),capacitor(4700 micro farad)used to store the charge,2N3904 npn transistor,2N3906 pnp transistor,small solar cells,voltage trigger and vibration motor.In this model "solar engine" is the major part,which checks whether the capacitor is charged enough.when it is,it dumps all the power to the motor.then the motor starts to plusate due to this pusatory motion it starts moving.  
+
+Referance: https://www.instructables.com/id/Make-a-Solar-Powered-Bug-Robot/
