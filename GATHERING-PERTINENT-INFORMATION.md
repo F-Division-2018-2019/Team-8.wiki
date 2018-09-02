@@ -6,7 +6,7 @@ Insects are the large group of animals which plays promienent role in maintainin
 
 (![](https://www.pexels.com/photo/nature-insect-ladybug-bug-35805/)
 
-# EXSISTING SOLUTION FOR THE PROBLEM:
+# EXISTING SOLUTION FOR THE PROBLEM:
 ##  1)WIFI ENABLED LADY BUGGY:
  ![](https://lh3.googleusercontent.com/taAH-M25U_624n81a0w_N0h4IXxcI19J8GZ_8RrW-DMLOrfE2-DDJ1a1Su0cKBSCzzkrLLc=s114)
    
