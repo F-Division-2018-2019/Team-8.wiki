@@ -48,4 +48,7 @@ lithium ion polymer battery are thin ,light and powerfull.The output ranges from
 5|Slide switch:
 Slide switches are mechanical switches using a slider that moves or slides from the open(off)position to the closed(on) position.They allow control over current flow in a circuit without having to manually cut splice wire.This type switch is best used for controlling current flow in small projects.The most common switch is metal slide that make contact with metal parts on the switch.As the slider is moved it causes the metal slide contact to slide from one set of metal contacts to other actuating the switch
 * features are:
-pilot light are to used indicate weather the switch is active
+* pilot light are to used indicate weather the switch is active
+* Illuminated switches have integral lamp to indicate connection to an energized circuit
+* wiping contact
+* Time delay
