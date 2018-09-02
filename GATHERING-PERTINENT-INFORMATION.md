@@ -3,6 +3,7 @@ Insects are the large group of animals which plays promienent role in maintainin
              And through this model by using the materials we wiil show the what actually the real lady bug does .
 * WHAT ARE LADY BUG?
 * lady bugs are the insects in which they are characterized by their oval shape body and with distinctive coloring.
+
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTt5-4O2vqoJKHwn9IwEHfhuEkk9xQlKb-q1_BDJBuRVF9ywlv6Hw)
 ![](https://www.pexels.com/photo/nature-insect-ladybug-bug-35805/)
 
