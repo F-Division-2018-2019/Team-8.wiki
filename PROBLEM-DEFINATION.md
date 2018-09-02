@@ -18,9 +18,12 @@ sl.no|questions to client|questions helps to designer|Answer to question|
 8|What type feature should be there in ladybug?|function|it should open its shell and wave the wing|
 9|When do you want to do this function?|function|when someone comes infront of it|
 10|Whether it should have the feature of flying?|function|No|
+11|Whether it should need special knowledge to operate it?|objective|No,It should be easily operatable by everyone|
 
 
 ### PROBLEM DEFINATION VERSION 1.1:
+
+* Design the bug bot for insect museum which should be easily operatable by everone,look like lady bug and easily transportable.
 
 
  
