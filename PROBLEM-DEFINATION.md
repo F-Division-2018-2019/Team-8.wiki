@@ -26,7 +26,7 @@ sl.no|questions to client|questions helps to designer|Answer to question|
 
 ### PROBLEM DEFINATION VERSION 1.1:
 
-* Design the bug bot for insect museum which should be easily operatable by everone,look like lady bug and easily transportable.
+* Design the bug bot for insect museum which should be easily operatable by everyone,look like lady bug and easily transportable.
 
 
  
