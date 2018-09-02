@@ -22,10 +22,11 @@ sl.no|questions to client|questions helps to designer|Answer to question|
 
 * priority among various objectives is set through a technique called pair-wise comparison chart(PCC).
 
- objective|Transport|Look like lady bug|Operatable by everyone|
----------|---------|------------------|----------------------|
-Transport|**|0|0|
-Look like lady bug|1|**|
+ objective|Transport|Look like lady bug|Operatable by everyone|Credits|
+---------|---------|------------------|----------------------|--------|
+Transport|**|0|0|0|
+Look like lady bug|1|**|1|2|
+Operatable by everyone|1|0|**|1|
 
 
 
