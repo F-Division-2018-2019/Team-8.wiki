@@ -105,3 +105,9 @@ It is the part of bug body which act as grip for body.
 |6|Gears is mechanical type|it can transmit power from one part to another|http://www.cs.cmu.edu|
 |7|micro USB extension cable is electronic type|it is used to control the device|www.yourcablestore.com|
 |8|chassis is a mechanical type|part of body|-|
+
+# SOURCES:
+* Search through internet
+* youtube videos
+* online sites
+* information about exiting products
