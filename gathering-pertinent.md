@@ -112,6 +112,7 @@ Infrared Obstacles sensor has builtin IR transmitted and IR receiver that sends 
 |6|Gears is mechanical type|it can transmit power from one part to another|http://www.cs.cmu.edu|
 |7|micro USB extension cable is electronic type|it is used to control the device|www.yourcablestore.com|
 |8|chassis is a mechanical type|part of body|-|
+|9|obstacle detector|it is a sensor used to detect obstacles|http://wiki.eprolabs.com|
 
 # SOURCES:
 * Search through internet
