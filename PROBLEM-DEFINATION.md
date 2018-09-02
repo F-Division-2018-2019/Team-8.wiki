@@ -8,7 +8,7 @@
 
 sl.no|questions to client|questions helps to designer|Answer to question|
 -----|-------------------|---------------------------|------------------|
-1|What should be the maximum size of the ladybug?|constraint|8*8*8 inches|
+1|What should be the maximum size of the ladybug?|constraint|8 * 8 * 8 inches|
 2|What should be the price limit?|constraint|less than 4000/- Rs|
 3|What should be the maximum weight of the ladybug?|constraint|less than 1 kg| 
 4|Whether it should be easily transportable are not?|objective|yes|
