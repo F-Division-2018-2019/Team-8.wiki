@@ -1,11 +1,9 @@
 # INTRODUCTION:
-Insects are the large group of animals which plays promienent role in maintaining in ecosystem.So these all to be studied and protected so as to balance the nature.So here we are going to portrait the robotic model of lady bug which is very helpful to understand the characteristics of lady bug. And also we will show the characteristics of lady bug through our model .
-             And through this model by using the materials we wiil show the what actually the real lady bug does .
-* WHAT ARE LADY BUG?
-* lady bugs are the insects in which they are characterized by their oval shape body and with distinctive coloring.
+Nowadays automation is playing major role in many fields and disciplines.some of the living creatures are been replaced by the robots for our convenience.robot is a machine,that can perform some operation b taking a instruction in the form of program or some other signals.These robots can be controlled externally through controlling devices or the control can also be embedded in it in the form of program.
 
-![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTt5-4O2vqoJKHwn9IwEHfhuEkk9xQlKb-q1_BDJBuRVF9ywlv6Hw)
-![](https://www.pexels.com/photo/nature-insect-ladybug-bug-35805/)
+# PERTINENT INFORMATION:
+Robots are contributing in man of the fields.Among them this lady bug bot is also one using which we can explain the basic features of the various insects.This bot can perform the operations like it open its shell and starts waving the wings and this operation is done when it finds the obstacle in front of it.
+             
 
 # EXISTING SOLUTION FOR THE PROBLEM:
 ##  1)WIFI ENABLED LADY BUGGY:
