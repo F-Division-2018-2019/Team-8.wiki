@@ -90,3 +90,18 @@ USB extension cable is usually used in connecting laptop or computer to other US
 
 
 
+# 8|Chassis:
+It is the part of bug body which act as grip for body.
+
+
+# Information collected
+|sl no|Parts used|mechanism|Links|
+|-----|----------|---------|-----|
+|1|axle wheel  is mechanical type|Controlled rotatory motion|www.softschool.com|
+|2|Ball bearing is mechanical type|Controlling the friction|http://www.astbearings.com|
+|3|Servo(fs90r)is mechanical and electronic type|it is a motor that helps in rotating gear|http://www.pololu.com|
+|4|Battery is electronic type|It stores energy to make use|http://batteryuniversity.com|
+|5|Slide switch is mechanical and electronic type|it is generally a on off machine|http://www.ckswitches.com|
+|6|Gears is mechanical type|it can transmit power from one part to another|http://www.cs.cmu.edu|
+|7|micro USB extension cable is electronic type|it is used to control the device|www.yourcablestore.com|
+|8|chassis is a mechanical type|part of body|-|
