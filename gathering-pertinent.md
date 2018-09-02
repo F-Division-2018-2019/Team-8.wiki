@@ -93,6 +93,13 @@ USB extension cable is usually used in connecting laptop or computer to other US
 # 8|Chassis:
 It is the part of bug body which act as grip for body.
 
+# 9|Obstacle detector:
+Infrared Obstacles sensor has builtin IR transmitted and IR receiver that sends out IR energy and looks for reflected IR energy to detect presence of any obstacle in front of the sensor module.the module has on board potentiometer that lets user adjust detection range.The has very good stable response even in ambient light or in dark ness
+
+
+
+
+
 
 # Information collected
 |sl no|Parts used|mechanism|Links|
