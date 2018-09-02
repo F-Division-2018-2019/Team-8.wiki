@@ -1,11 +1,11 @@
-# INTRODUCTION:
+##  INTRODUCTION:
 Nowadays automation is playing major role in many fields and disciplines. some of the living creatures are been replaced by the robots for our convenience.robot is a machine,that can perform some operation b taking a instruction in the form of program or some other signals.These robots can be controlled externally through controlling devices or the control can also be embedded in it in the form of program.
 
-# PERTINENT INFORMATION:
+##  PERTINENT INFORMATION:
 Robots are contributing in many of the fields.Among them this lady bug bot is also one using which we can explain the basic features of the various insects.This bot can perform the operations like it open its shell and starts waving the wings and this operation is done when it finds the obstacle in front of it.
              
 
-# EXISTING SOLUTION FOR THE PROBLEM:
+##  EXISTING SOLUTION FOR THE PROBLEM:
 ##  1)WIFI ENABLED LADY BUGGY:
  ![](https://lh3.googleusercontent.com/taAH-M25U_624n81a0w_N0h4IXxcI19J8GZ_8RrW-DMLOrfE2-DDJ1a1Su0cKBSCzzkrLLc=s114)
       
