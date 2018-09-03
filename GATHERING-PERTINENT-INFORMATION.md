@@ -67,6 +67,7 @@ Robots are contributing in many of the fields.Among them this lady bug bot is al
 * axle is pin or shaft on or with which wheels revolve,with fixed wheels,one of the basic single machines for amplifying force combined with the wheel,in its earlist form it was used for raising weights and water buckets from well.
 
 
+
 * wheel a circular frame hard material that may be solid,partly solid,or spoked and that is capable of turning on an ankle.As the wheel made controlled rotatory motion possible,it was of decisive importance in machine design.
 
 
