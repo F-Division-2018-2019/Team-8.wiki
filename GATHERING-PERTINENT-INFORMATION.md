@@ -75,10 +75,7 @@ Robots are contributing in many of the fields.Among them this lady bug bot is al
 ##  2|Ball bearing cap:
 ball bearing is a type of rolling about bearing that croses balls to maintain the separation between the bearing races.The purpose of a ball bearing is to reduce friction and support radial and axial loads.In most application one race is stationary and the other attached to the rotating assembly (eg;shaft).As one of the bearing races rotats it causes the balls to rotate as well.Beacuse the balls are rolling they have much lower coefficient of friction than if two flat surface were shafting against each other.
 
-
-
-
-
+![](https://images-na.ssl-images-amazon.com/images/I/51glvCqw6kL._SX342_.jpg)
 
 
 ## 3|Servo(FS90R continuous rotation):
