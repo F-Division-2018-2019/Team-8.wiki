@@ -119,10 +119,12 @@ It is the part of bug body which act as grip for body.
 Infrared Obstacles sensor has builtin IR transmitted and IR receiver that sends out IR energy and looks for reflected IR energy to detect presence of any obstacle in front of the sensor module.the module has on board potentiometer that lets user adjust detection range.The has very good stable response even in ambient light or in dark ness
 ![](http://www.mpja.com/images/33024-large.jpg)
 
-## Arduino Uno:
+## 10|Arduino Uno:
 Auduino UNO  is an open source platform used for building electronics projects.Arduino consists of both a physical programmable circuit board or microcontroller and a piece of software,or INTEGRATED DEVELOPMENT ENVIRONMENT(IDE)that runs compputer,used to write and upload computer code to the physical board.arduino does not need a separate piece of hardware called programmer in order to load a new code onto the board insted usb cable is used.
 
 ![](https://kitskart.com/wp-content/uploads/2017/09/Arduino-Uno-R3-1.jpg)
+
+
 
 
 
