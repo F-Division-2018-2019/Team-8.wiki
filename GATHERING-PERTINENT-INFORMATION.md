@@ -101,8 +101,9 @@ Slide switches are mechanical switches using a slider that moves or slides from 
 * pilot light are to used indicate weather the switch is active
 * Illuminated switches have integral lamp to indicate connection to an energized circuit
 * wiping contact
-* Time delay
+* Time delay 
 
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTibzmQoBpad10px5ZJjCMvM6mEkdktrENnVTA3Utr6ruDCNZSp)
 
 
 
