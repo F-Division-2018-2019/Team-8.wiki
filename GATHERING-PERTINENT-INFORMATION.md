@@ -79,7 +79,6 @@ ball bearing is a type of rolling about bearing that croses balls to maintain th
 
 
 
-
 ## 3|Servo(FS90R continuous rotation):
 A servo motor is a rotatory actuator that allows for precise control of angular position.It consists of a motor and sensor for feedback position.A drive is used to collect the feedback from the sensor to precisely control the position of motor.There are two types of servo motor,standard and continuous.The form we are using is continuous servo motor,it does not have a limit on its range motion,so insted of the having the in put signal determines which position the source should rotate to,it relates to the rotatory speed direction.
 
