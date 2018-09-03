@@ -130,6 +130,21 @@ Auduino UNO  is an open source platform used for building electronics projects.A
 
 
 
+## 11|IR SENSOR:
+An IR Sensor is an electronic device,that emits in order to sense some aspects of surrounding. An IR sensor can measure the heat of an object as well as detect the motion.These types of sensor measure only infrared radiation, rather than emitting it that is called as a passive IR Sensor.
+Circuit comprises the following components
+* LM358 IC 2 IR transmitter and receiver pair
+* Resistor of the range of kilo ohms
+* variable resistor
+* LED
+
+![](https://www.elprocus.com/wp-content/uploads/2015/01/IR-sensor-circuit-diagram-400x250.jpg)
+
+![](https://www.elprocus.com/wp-content/uploads/2015/01/ir-sensor-300x245.jpg)
+
+
+
+
 
 ##  SOURCES:
 
