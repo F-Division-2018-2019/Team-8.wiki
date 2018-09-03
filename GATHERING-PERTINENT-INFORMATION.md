@@ -78,19 +78,17 @@ ball bearing is a type of rolling about bearing that croses balls to maintain th
 ![](https://images-na.ssl-images-amazon.com/images/I/51glvCqw6kL._SX342_.jpg)
 
 
-## 3|Servo(FS90R continuous rotation):
-A servo motor is a rotatory actuator that allows for precise control of angular position.It consists of a motor and sensor for feedback position.A drive is used to collect the feedback from the sensor to precisely control the position of motor.There are two types of servo motor,standard and continuous.The form we are using is continuous servo motor,it does not have a limit on its range motion,so insted of the having the in put signal determines which position the source should rotate to,it relates to the rotatory speed direction.
+## 3|Motors:
+A motor is a rotatory actuator that allows for precise control of angular position.It consists of a motor and sensor for feedback position.A drive is used to collect the feedback from the sensor to precisely control the position of motor.There are two types of motor,standard and continuous.The form we are using is continuous servo motor,it does not have a limit on its range motion,so insted of the having the in put signal determines which position the source should rotate to,it relates to the rotatory speed direction.
 
-
-
+![](http://www.goldmine-elec-products.com/images/GP21B.jpg)
 
 
 
 ## 4|Battery:
 lithium ion polymer battery are thin ,light and powerfull.The output ranges from 4.2v when completly charged to 3.2v.This battery has a capacity of 1200mAh for a total of 4.5wh.The batteries come preattached with a genuine 2-pin-JST-PH connector.It is used to run bug.
 
-
-
+![](https://cdn.sparkfun.com//assets/parts/1/1/4/0/1/13813-01.jpg)
 
 
 ##  5|Slide switch:
@@ -108,11 +106,11 @@ Slide switches are mechanical switches using a slider that moves or slides from 
 ##  6|Gears:
 Gears are used for transmitting power from part of machine to another.If you connect two gears together and one has more teeth than other,second one has to turn round faster to keep up.This gear can be used for a bug model,as it will be helpful in moving the model.The main use of gear is to change the direction ,as the two gear mesh together ,the second one always turn in the opposite direction.So if the first one turns in clock wise another should turn in anti clock wise direction ,it can also increase the force.
 
-
+![](https://www.picclickimg.com/d/l400/pict/162592519808_/26-Types-Plastic-Assorted-Gear-Set-for-DIY.jpg)
 
 ## 7|Micro USB extension cable:
 USB extension cable is usually used in connecting laptop or computer to other USB equipment and devices.It may include a digital camera , a scanner,a printer or may be another computer.A USB extension cable comes in different sizes and ranges.USB active extension cables contain electronics that regenerate the USB signal,it can be used in a regular USB cable in conjunction with an active cable as long as the regular cable is not more than 5 meters long. 
-
+![](https://www.flyingtech.co.uk/sites/default/files/Product_images/FC%20USB%20Extension.jpg)
 
 ##  8|Chassis:
 It is the part of bug body which act as grip for body.
