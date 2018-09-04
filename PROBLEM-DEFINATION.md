@@ -24,9 +24,10 @@ Obtain the information through basic survey and customer interaction and arrive 
 
 |observation and from lit.survey|requirements|
 |-------------------------------|------------|
-|1.Our team has visited many shops in order to make survey on different types required materials|           
-|2.Online survey was made to know the various types of existing solution in order to make lady bug| 
-|3.During our online survey we found out few videos on how to design lady bug|
+|1.Survey was made to know the cost of the materials in the market|cost of materials should be within the range of 100 to 4000|
+|2.Online survey was made to know the design of the model|Look like lady bug|
+|3.Based on the weight of the machine that he can carry|weight should be within 1kg|
+
 
 
 
