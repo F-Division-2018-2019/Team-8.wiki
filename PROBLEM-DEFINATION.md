@@ -45,7 +45,9 @@ Operatable by everyone|1|0|**|1|
 # Rank the objective:
 
 1.it should look like lady bug
+
 2.operatable easily by every person
+
 3.Easily transportable
 
 # PROBLEM DEFINATION VERSION 1.1:
@@ -53,17 +55,25 @@ Operatable by everyone|1|0|**|1|
 * newly launched insect museum is willing to make bug bot through which they can show audience basic features of various insects.That should look like lady bug,it should be easily operatable by common person and moreover it should be easily transportable from one place to another
 
 # Identify the constraints:
+
 1.Maximum size of lady bug
+
 2.Price limit
+
+
 3.Weight of lady bug
+
 4.sensing limit
 
 # Problem definition version 1.2
 Newly launched insect museum is willing to make bug bot through which they can show audience basic features of various insects.That should look like lady bug,it should be easily operatable by common person and moreover it should be easily transportable from one place to another. The maximum size of the ladybug should be 8,8,8 inches and price limit of the ladybug should not exceed 4000/-Rs. The maximum weight of the ladybug should be less than 1kg and it should sense a person at 12cm around bug.
 
 # Establish Function:
+
 1.Controlled through mobile
+
 2.It should open its wings
+
 3.Bug should be movable
 
 # Problem definition version 1.3
