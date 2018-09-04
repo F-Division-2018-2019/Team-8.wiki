@@ -20,13 +20,14 @@ sl.no|questions to client|questions helps to designer|Answer to question|
 10|Whether it should have the feature of flying?|function|No|
 11|Whether it should need special knowledge to operate it?|objective|No,It should be easily operatable by everyone|
 
-Obtain the information through basic survey and customer interaction and arrive at requirements 
+* Obtain the information through basic survey and customer interaction and arrive at requirements 
 
 |observation and from lit.survey|requirements|
 |-------------------------------|------------|
 |1.Survey was made to know the cost of the materials in the market|cost of materials should be within the range of 100 to 4000|
 |2.Online survey was made to know the design of the model|Look like lady bug|
 |3.Based on the weight of the machine that he can carry|weight should be within 1kg|
+|4.online survey was made to collect information regarding various materials|information|
 
 
 
