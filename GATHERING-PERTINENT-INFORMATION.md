@@ -106,20 +106,20 @@ Slide switches are mechanical switches using a slider that moves or slides from 
 
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTibzmQoBpad10px5ZJjCMvM6mEkdktrENnVTA3Utr6ruDCNZSp)
 
-                                             fig 8. [8] (figure of slide switch)
+                                             fig 9. [9] (figure of slide switch)
 
 ##  6|Gears:
 Gears are used for transmitting power from part of machine to another.If you connect two gears together and one has more teeth than other,second one has to turn round faster to keep up.This gear can be used for a bug model,as it will be helpful in moving the model.The main use of gear is to change the direction ,as the two gear mesh together ,the second one always turn in the opposite direction.So if the first one turns in clock wise another should turn in anti clock wise direction ,it can also increase the force.
 
 ![](https://www.picclickimg.com/d/l400/pict/162592519808_/26-Types-Plastic-Assorted-Gear-Set-for-DIY.jpg)
 
-                                           fig 9. [9] (figure of gears)
+                                           fig 10. [10] (figure of gears)
 
 ## 7|Micro USB extension cable:
 USB extension cable is usually used in connecting laptop or computer to other USB equipment and devices.It may include a digital camera , a scanner,a printer or may be another computer.A USB extension cable comes in different sizes and ranges.USB active extension cables contain electronics that regenerate the USB signal,it can be used in a regular USB cable in conjunction with an active cable as long as the regular cable is not more than 5 meters long. 
 ![](https://www.flyingtech.co.uk/sites/default/files/Product_images/FC%20USB%20Extension.jpg)
 
-                                        fig 10. [10] (figure of micro usb extension cable)
+                                        fig 11. [11] (figure of micro usb extension cable)
 
 ##  8|Chassis:
 It is the part of bug body which act as grip for body.
@@ -128,14 +128,14 @@ It is the part of bug body which act as grip for body.
 Infrared Obstacles sensor has builtin IR transmitted and IR receiver that sends out IR energy and looks for reflected IR energy to detect presence of any obstacle in front of the sensor module.the module has on board potentiometer that lets user adjust detection range.The has very good stable response even in ambient light or in dark ness
 ![](http://www.mpja.com/images/33024-large.jpg)
 
-                                          fig 11. [11] (figure of obstacle detector sensor)
+                                          fig 12. [12] (figure of obstacle detector sensor)
 
 ## 10|Arduino Uno:
 Auduino UNO  is an open source platform used for building electronics projects.Arduino consists of both a physical programmable circuit board or microcontroller and a piece of software,or INTEGRATED DEVELOPMENT ENVIRONMENT(IDE)that runs compputer,used to write and upload computer code to the physical board.arduino does not need a separate piece of hardware called programmer in order to load a new code onto the board insted usb cable is used.
 
 ![](https://kitskart.com/wp-content/uploads/2017/09/Arduino-Uno-R3-1.jpg)
 
-                                        fig 12. [12] (figure of arduino uno)
+                                        fig 13. [13] (figure of arduino uno)
 
 
 ## 11|IR SENSOR:
@@ -148,12 +148,12 @@ Circuit comprises the following components
 
 ![](https://www.elprocus.com/wp-content/uploads/2015/01/IR-sensor-circuit-diagram-400x250.jpg)
 
-                                         fig 13. [13] (circuit diagram of the IR sensor ) 
+                                         fig 14. [14] (circuit diagram of the IR sensor ) 
 
 
 ![](https://www.elprocus.com/wp-content/uploads/2015/01/ir-sensor-300x245.jpg)
 
-                                         fig 14. [14] (figure of IR sensor)
+                                         fig 15. [15] (figure of IR sensor)
 
 
 ##  12|PIR Sensor:
@@ -161,7 +161,7 @@ Passive Infrared Sensor allow to sense motion,almost always used to detect wheth
 
 ![](https://www.dexterindustries.com/wp-content/uploads/2015/07/Grove-Motion-Sensor.jpg)
 
-                                        fig 15. [15] (figure of PIR sensor)
+                                        fig 16. [16] (figure of PIR sensor)
 
 
 ##  13|Limit Switch:
@@ -169,7 +169,7 @@ Passive Infrared Sensor allow to sense motion,almost always used to detect wheth
 
 ![](https://i.pinimg.com/originals/12/70/98/127098055415496beafe8046f2bf261a.jpg)
  
-                                          fig 16.[16] (figure of limit switch)
+                                          fig 17.[17] (figure of limit switch)
 
 ##  14|2-Channel Relay:
  A Relay is defined as an electrically operated switch,there main use is controlling circuits by a low power signal.
@@ -181,7 +181,7 @@ The L298 driver is high voltage,high current dual ful bridge driver designed to 
 
 ![](https://cdn.instructables.com/F93/HPKM/ID2XEAO7/F93HPKMID2XEAO7.LARGE.jpg)
 
-                                      fig 17. [17] (figure of L298 motor driver)
+                                      fig 18. [18] (figure of L298 motor driver)
 
 ##  SOURCES:
 
@@ -207,7 +207,25 @@ https://www.instructables.com/id/BugBot/
 4]This design of the bug bot uses the solar energy as its power supply and uses less electronic circuit.It is easy to design.
  https://www.instructables.com/id/Make-a-Solar-Powered-Bug-Robot/
 
+5.This is the device called axle wheel which was invented by the Renaissance scientists.The main need of this device is using which we can connect the wheels to vehicles and etc.
+https://en.wikipedia.org/wiki/Wheel_and_axle
 
+6.This is the device called ball bearing.which was invented by "Philip vaughan".Using which we can reduce the friction and we can make the movement of any device more smoother.
+https://en.wikipedia.org/wiki/Ball_bearing
+
+7.Servo motor is the rotatory actuator which allows the precise control of linear or angular position,acceleration and etc.It was invented by A volta in 1800, and which was further modified by H.C.Oersted in 1820.
+https://en.wikipedia.org/wiki/Ball_bearing  
+
+8.This the device called battery invented by "Alessandro Volta". which can store the power in it.and using which we can give can give the power supply when ever in need.
+https://en.wikipedia.org/wiki/History_of_the_battery
+
+9.It is the device called slide switch,It is the circute that break downs the flow of current through,which are of two types two sided switch and single sided switch.
+https://en.wikipedia.org/wiki/Switch
+
+10.It is the device called gear.This was designed by Refering the principle of the screw.using which we can transfer the energy from one wheel to another wheel.
+https://en.wikipedia.org/wiki/Gear
+
+11.
 
 
 
