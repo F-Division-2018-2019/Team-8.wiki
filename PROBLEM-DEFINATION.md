@@ -1,8 +1,8 @@
                                              PROBLEM DEFINATION
 
 1) DESIGNERS: Krishna,Prabhu,Karun,karthikay
-2) CLIENTS:Sajeev sir
-3) USERS:
+2) CLIENTS:Sanjeev sir
+3) USERS:sanjeev sir
 
 ###  QUESTIONS TO CLIENT
 
