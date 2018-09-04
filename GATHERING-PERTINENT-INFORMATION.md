@@ -175,12 +175,13 @@ Passive Infrared Sensor allow to sense motion,almost always used to detect wheth
 Features:Control signal,Rated load,Contact action time,Interface board,Equipment,Supported micro controls.
 ![](https://cdn.shopify.com/s/files/1/1546/3951/products/HTB1dWsLIVXXXXXzXXXXq6xXFXXXD_1024x1024.jpg?v=1527267787)
 
+                                             fig 18.[18] (figure of two channel relay)
 ## L298 Motor DRiver:
 The L298 driver is high voltage,high current dual ful bridge driver designed to accpept standard TTL logic levels and drive inductive loads such relays,solenoids,DC and stepping motors.Two enable inputs are provided to enable or disable device independently of the input signals.
 
 ![](https://cdn.instructables.com/F93/HPKM/ID2XEAO7/F93HPKMID2XEAO7.LARGE.jpg)
 
-                                      fig 18. [18] (figure of L298 motor driver)
+                                      fig 19. [19] (figure of L298 motor driver)
 
 ##  SOURCES:
 
@@ -233,8 +234,24 @@ https://wiki.eprolabs.com/index.php?title=IR_Obstacle_Sensor
 13.This is the circuit called arduino which was invented "Massimo Banz".It consist variety of micro processor and controll.And is the open source computer hardware.it can sense and control objects in the physical and digital world.   
 https://en.wikipedia.org/wiki/Arduino
 
-14.This the circute called IR sensor(infrared sensor) invented by "samuel pierpont langley".it consists of infrared rays emitter. This emitted rays are reflected by obstacle.so why it can sense the obstacle.
+14.It is the circuit diagram of ir sensor.Using which we can connect the ir sensor to the given circuit.
 https://wiki.eprolabs.com/index.php?title=IR_Obstacle_Sensor
+
+15.This the circute called IR sensor(infrared sensor) invented by "samuel pierpont langley".it consists of infrared rays emitter. This emitted rays are reflected by obstacle.so why it can sense the obstacle.
+https://wiki.eprolabs.com/index.php?title=IR_Obstacle_Sensor
+
+16.This is the circuit called PIR sensor which stands for passive infrared sensor.This can measure the infrared light radiating from the object in its field of view.
+https://en.wikipedia.org/wiki/Passive_infrared_sensor
+
+17.This is the switch operated by the motion of machine part or presence of an object.Limit switches are used in variety of applications and environments because of their ruggednes,ease of installation,and reliability of operation.
+https://en.wikipedia.org/wiki/Limit_switch
+
+18.This is the circuit called two channel relay switch.Which relays the maximum output: DC 30V/10A, AC 250V/10A.
+http://www.geeetech.com/wiki/index.php/2-Channel_Relay_module
+
+19.This is the circuit called L298 motor driver is an integrated monolithic circuit in an multiwatt and powerSO20 packages.For this two enable inputs are provide to enable or disable device independently of the input signal.
+http://wiki.sunfounder.cc/index.php?title=Motor_Driver_Module-L298N
+
 
 
 
