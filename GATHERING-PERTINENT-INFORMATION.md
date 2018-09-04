@@ -195,11 +195,11 @@ The sources are as follows
 * information about exiting products
 
 ## References:
-* https://www.instructables.com/id/Lady-Buggy/
-* https://www.instructables.com/id/BugBot/
-* https://www.instructables.com/id/How-to-Build-a-Robot-The-BeetleBot-v2-Revisite/
-* https://www.instructables.com/id/Make-a-Solar-Powered-Bug-Robot/
-* https://www.youtube.com/watch?v=aAwIj4v-vbY
+1] https://www.instructables.com/id/Lady-Buggy/ (figure of wifi enabled lady bug)
+2] https://www.instructables.com/id/BugBot/ (figure of simple lady bug bot)
+3] https://www.instructables.com/id/How-to-Build-a-Robot-The-BeetleBot-v2-Revisite/ (figure of beetle bot)
+4] https://www.instructables.com/id/Make-a-Solar-Powered-Bug-Robot/ (figure of solar bug bot)
+*  https://www.youtube.com/watch?v=aAwIj4v-vbY
 * https://www.youtube.com/watch?v=ftqF8o0Z6d8
 * https://www.instructables.com/id/Lady-Buggy/
 * https://www.instructables.com/id/BugBot/
