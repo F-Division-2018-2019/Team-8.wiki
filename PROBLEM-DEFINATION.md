@@ -1,6 +1,6 @@
                                              PROBLEM DEFINATION
 
-1) DESIGNERS: Krishna,Prabhu,Karun,karthikay
+1) DESIGNERS: Krishna,karaveeraprabhu,Karun,karthikay
 2) CLIENTS: Mr.Sanjeev
 3) USERS: Mr.Sanjeev 
 
