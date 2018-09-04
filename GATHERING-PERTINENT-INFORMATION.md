@@ -51,7 +51,8 @@ Robots are contributing in many of the fields.Among them this lady bug bot is al
 
 |sl no|Parts used|mechanism|Links|
 |-----|----------|---------|-----|
-|1|axle wheel  is mechanical type|Controlled rotatory motion|www.softschool.com|
+|1|axle wheel  is mechanical type|Controlled rotatory motion|https://en.wikipedia.org/wiki/Wheel_and_axle|
+
 |2|Ball bearing is mechanical type|Controlling the friction|http://www.astbearings.com|
 |3|Servo(fs90r)is mechanical and electronic type|it is a motor that helps in rotating gear|http://www.pololu.com|
 |4|Battery is electronic type|It stores energy to make use|http://batteryuniversity.com|
