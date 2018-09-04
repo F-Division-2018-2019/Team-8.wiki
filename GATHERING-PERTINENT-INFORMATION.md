@@ -195,61 +195,61 @@ The sources are as follows
 * information about exiting products
 
 ## References:
-1.It is the wifi enabled lady buggy which can be operated through ios devices.which needs only red button around the screen which acts as the remote to control it.   
+[1].It is the wifi enabled lady buggy which can be operated through ios devices.which needs only red button around the screen which acts as the remote to control it.   
 https://www.instructables.com/id/Lady-Buggy/
 
-2.It is the simple lady bug bot which is able to move with the help of the vibration the motor which id experiencing the unbalanced weight at its ritation part.
+[2].It is the simple lady bug bot which is able to move with the help of the vibration the motor which id experiencing the unbalanced weight at its ritation part.
 https://www.instructables.com/id/BugBot/
 
-3.This model of lady bug bot is able to move due to the rotation of the motor at the bottom of this model.
+[3].This model of lady bug bot is able to move due to the rotation of the motor at the bottom of this model.
  https://www.instructables.com/id/How-to-Build-a-Robot-The-BeetleBot-v2-Revisite/
 
-4]This design of the bug bot uses the solar energy as its power supply and uses less electronic circuit.It is easy to design.
+[4]This design of the bug bot uses the solar energy as its power supply and uses less electronic circuit.It is easy to design.
  https://www.instructables.com/id/Make-a-Solar-Powered-Bug-Robot/
 
-5.This is the device called axle wheel which was invented by the Renaissance scientists.The main need of this device is using which we can connect the wheels to vehicles and etc.
+[5].This is the device called axle wheel which was invented by the Renaissance scientists.The main need of this device is using which we can connect the wheels to vehicles and etc.
 https://en.wikipedia.org/wiki/Wheel_and_axle
 
-6.This is the device called ball bearing.which was invented by "Philip vaughan".Using which we can reduce the friction and we can make the movement of any device more smoother.
+[6].This is the device called ball bearing.which was invented by "Philip vaughan".Using which we can reduce the friction and we can make the movement of any device more smoother.
 https://en.wikipedia.org/wiki/Ball_bearing
 
-7.Servo motor is the rotatory actuator which allows the precise control of linear or angular position,acceleration and etc.It was invented by A volta in 1800, and which was further modified by H.C.Oersted in 1820.
+[7].Servo motor is the rotatory actuator which allows the precise control of linear or angular position,acceleration and etc.It was invented by A volta in 1800, and which was further modified by H.C.Oersted in 1820.
 https://en.wikipedia.org/wiki/Ball_bearing  
 
-8.This the device called battery invented by "Alessandro Volta". which can store the power in it.and using which we can give can give the power supply when ever in need.
+[8].This the device called battery invented by "Alessandro Volta". which can store the power in it.and using which we can give can give the power supply when ever in need.
 https://en.wikipedia.org/wiki/History_of_the_battery
 
-9.It is the device called slide switch,It is the circute that break downs the flow of current through,which are of two types two sided switch and single sided switch.
+[9].It is the device called slide switch,It is the circute that break downs the flow of current through,which are of two types two sided switch and single sided switch.
 https://en.wikipedia.org/wiki/Switch
 
-10.It is the device called gear.This was designed by Refering the principle of the screw.using which we can transfer the energy from one wheel to another wheel.
+[10].It is the device called gear.This was designed by Refering the principle of the screw.using which we can transfer the energy from one wheel to another wheel.
 https://en.wikipedia.org/wiki/Gear
 
-11.This is the device called Micro Usb extension cable which is usally used in the laptops and all.The full  form of USB is universal serial bus.initially USB was invented by ajay bhatt.Further using his concepts further modifications are made to usb cable micro usb cable and so on.
+[11].This is the device called Micro Usb extension cable which is usally used in the laptops and all.The full  form of USB is universal serial bus.initially USB was invented by ajay bhatt.Further using his concepts further modifications are made to usb cable micro usb cable and so on.
 https://en.wikipedia.org/wiki/USB
 
-12.This is the circute sensor.nowadays these types of sensors are used in the various artificial intelligence car and some of the robots to just avoid or sense the obstacle in front of it.
+[12].This is the circute sensor.nowadays these types of sensors are used in the various artificial intelligence car and some of the robots to just avoid or sense the obstacle in front of it.
 https://wiki.eprolabs.com/index.php?title=IR_Obstacle_Sensor
 
-13.This is the circuit called arduino which was invented "Massimo Banz".It consist variety of micro processor and controll.And is the open source computer hardware.it can sense and control objects in the physical and digital world.   
+[13].This is the circuit called arduino which was invented "Massimo Banz".It consist variety of micro processor and controll.And is the open source computer hardware.it can sense and control objects in the physical and digital world.   
 https://en.wikipedia.org/wiki/Arduino
 
-14.It is the circuit diagram of ir sensor.Using which we can connect the ir sensor to the given circuit.
+[14].It is the circuit diagram of ir sensor.Using which we can connect the ir sensor to the given circuit.
 https://wiki.eprolabs.com/index.php?title=IR_Obstacle_Sensor
 
-15.This the circute called IR sensor(infrared sensor) invented by "samuel pierpont langley".it consists of infrared rays emitter. This emitted rays are reflected by obstacle.so why it can sense the obstacle.
+[15].This the circute called IR sensor(infrared sensor) invented by "samuel pierpont langley".it consists of infrared rays emitter. This emitted rays are reflected by obstacle.so why it can sense the obstacle.
 https://wiki.eprolabs.com/index.php?title=IR_Obstacle_Sensor
 
-16.This is the circuit called PIR sensor which stands for passive infrared sensor.This can measure the infrared light radiating from the object in its field of view.
+[16].This is the circuit called PIR sensor which stands for passive infrared sensor.This can measure the infrared light radiating from the object in its field of view.
 https://en.wikipedia.org/wiki/Passive_infrared_sensor
 
-17.This is the switch operated by the motion of machine part or presence of an object.Limit switches are used in variety of applications and environments because of their ruggednes,ease of installation,and reliability of operation.
+[17].This is the switch operated by the motion of machine part or presence of an object.Limit switches are used in variety of applications and environments because of their ruggednes,ease of installation,and reliability of operation.
 https://en.wikipedia.org/wiki/Limit_switch
 
-18.This is the circuit called two channel relay switch.Which relays the maximum output: DC 30V/10A, AC 250V/10A.
+[18].This is the circuit called two channel relay switch.Which relays the maximum output: DC 30V/10A, AC 250V/10A.
 http://www.geeetech.com/wiki/index.php/2-Channel_Relay_module
 
-19.This is the circuit called L298 motor driver is an integrated monolithic circuit in an multiwatt and powerSO20 packages.For this two enable inputs are provide to enable or disable device independently of the input signal.
+[19].This is the circuit called L298 motor driver is an integrated monolithic circuit in an multiwatt and powerSO20 packages.For this two enable inputs are provide to enable or disable device independently of the input signal.
 http://wiki.sunfounder.cc/index.php?title=Motor_Driver_Module-L298N
 
 
