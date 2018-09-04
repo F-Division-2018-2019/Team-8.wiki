@@ -52,7 +52,6 @@ Robots are contributing in many of the fields.Among them this lady bug bot is al
 |sl no|Parts used|mechanism|Links|
 |-----|----------|---------|-----|
 |1|axle wheel  is mechanical type|Controlled rotatory motion|https://en.wikipedia.org/wiki/Wheel_and_axle|
-
 |2|Ball bearing is mechanical type|Controlling the friction|http://www.astbearings.com|
 |3|Servo(fs90r)is mechanical and electronic type|it is a motor that helps in rotating gear|http://www.pololu.com|
 |4|Battery is electronic type|It stores energy to make use|http://batteryuniversity.com|
@@ -225,9 +224,17 @@ https://en.wikipedia.org/wiki/Switch
 10.It is the device called gear.This was designed by Refering the principle of the screw.using which we can transfer the energy from one wheel to another wheel.
 https://en.wikipedia.org/wiki/Gear
 
-11.
+11.This is the device called Micro Usb extension cable which is usally used in the laptops and all.The full  form of USB is universal serial bus.initially USB was invented by ajay bhatt.Further using his concepts further modifications are made to usb cable micro usb cable and so on.
+https://en.wikipedia.org/wiki/USB
 
+12.This is the circute sensor.nowadays these types of sensors are used in the various artificial intelligence car and some of the robots to just avoid or sense the obstacle in front of it.
+https://wiki.eprolabs.com/index.php?title=IR_Obstacle_Sensor
 
+13.This is the circuit called arduino which was invented "Massimo Banz".It consist variety of micro processor and controll.And is the open source computer hardware.it can sense and control objects in the physical and digital world.   
+https://en.wikipedia.org/wiki/Arduino
+
+14.This the circute called IR sensor(infrared sensor) invented by "samuel pierpont langley".it consists of infrared rays emitter. This emitted rays are reflected by obstacle.so why it can sense the obstacle.
+https://wiki.eprolabs.com/index.php?title=IR_Obstacle_Sensor
 
 
 
