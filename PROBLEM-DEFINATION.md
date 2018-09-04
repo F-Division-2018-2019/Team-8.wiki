@@ -29,14 +29,10 @@ sl.no|questions to client|questions helps to designer|Answer to question|
 |3.Based on the weight of the machine that he can carry|weight should be within 1kg|
 |4.online survey was made to collect information regarding various materials|information|
 
-
-
-
-
-
-
-
-
+# Clients Objective:
+* It should be easily transportable
+* The should look like lady bug
+* Easily opreatable by common person
 
 * priority among various objectives is set through a technique called pair-wise comparison chart(PCC).
 
@@ -45,12 +41,20 @@ sl.no|questions to client|questions helps to designer|Answer to question|
 Transport|**|0|0|0|
 Look like lady bug|1|**|1|2|
 Operatable by everyone|1|0|**|1|
-
-
+# Rank the objective:
+1.it should look like lady bug
+2.operatable easily by every person
+3.Easily transportable
 
 ### PROBLEM DEFINATION VERSION 1.1:
 
 * newly launched insect museum is willing to make bug bot through which they can show audience basic features of various insects.That should look like lady bug,it should be easily operatable by common person and moreover it should be easily transportable from one place to another
+
+# Identify the constraints:
+1.Maximum size of lady bug
+2.Price limit
+3.Weight of lady bug
+4.sensing limit
 
 
  
