@@ -148,7 +148,8 @@ Circuit comprises the following components
 
 
 ##  12|TIR Sensor:
-    Thermal Infrared Sensor reads surface temperatures of objects.It is a non-contact thermometer based on the MLX90614 Detecting the infrared radiation from an object,the sensor can read can object temperatures between -90F and 700F.The sensor has a high accuracy of 0.5C and a resolution of 0.02C.The Thermal Infrared Sensor reads both the ambient temperature and the surface temperature of the object that the sensor is pointed towards.
+
+Thermal Infrared Sensor reads surface temperatures of objects.It is a non-contact thermometer based on the MLX90614 Detecting the infrared radiation from an object,the sensor can read can object temperatures between -90F and 700F.The sensor has a high accuracy of 0.5C and a resolution of 0.02C.The Thermal Infrared Sensor reads both the ambient temperature and the surface temperature of the object that the sensor is pointed towards.
 
 ![](https://32414320wji53mwwch1u68ce-wpengine.netdna-ssl.com/wp-content/uploads/2011/05/TIR-Backside-2-300x215.jpg)
 
@@ -175,11 +176,17 @@ The sources are as follows
 4) https://www.instructables.com/id/Make-a-Solar-Powered-Bug-Robot/
 
 ## Reference we made:
+
 1) https://www.youtube.com/watch?v=aAwIj4v-vbY
+
 2) https://www.youtube.com/watch?v=ftqF8o0Z6d8
-3)https://www.instructables.com/id/Lady-Buggy/
-4)https://www.instructables.com/id/BugBot/
-5)https://www.instructables.com/id/How-to-Build-a-Robot-The-BeetleBot-v2-Revisite/
+
+  3)https://www.instructables.com/id/Lady-Buggy/
+
+  4)https://www.instructables.com/id/BugBot/
+
+  5)https://www.instructables.com/id/How-to-Build-a-Robot-The-BeetleBot-v2-Revisite/
+
 6) https://www.instructables.com/id/Make-a-Solar-Powered-Bug-Robot/
 
 
