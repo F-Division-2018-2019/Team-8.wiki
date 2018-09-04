@@ -156,7 +156,7 @@ Circuit comprises the following components
 
 
 ##  12|PIR Sensor:
-Passive Infrared Sensor allow to sense motion,almost always used to detect whether a human has moved in or out of the sensor range.PIR are bascically made of pyro electric sensor,which can detect levels of infrared radiation.
+Passive Infrared Sensor allow to sense motion,almost always used to detect whether a human has moved in or out of the sensor range.PIR are bascically made of pyro electric sensor,which can detect levels of infrared radiation.[23]
 
 ![](https://www.dexterindustries.com/wp-content/uploads/2015/07/Grove-Motion-Sensor.jpg)
 
@@ -164,7 +164,7 @@ Passive Infrared Sensor allow to sense motion,almost always used to detect wheth
 
 
 ##  13|Limit Switch:
- A switch that operates as an automatic control to prevent a mechanism or process from going beyond a prescribed limit.
+ A switch that operates as an automatic control to prevent a mechanism or process from going beyond a prescribed limit.[24]
 
 ![](https://i.pinimg.com/originals/12/70/98/127098055415496beafe8046f2bf261a.jpg)
  
@@ -260,3 +260,10 @@ https://www.elprocus.com/infrared-ir-sensor-circuit-and-working/
 
 [22].An servo motor is high technology devices in the industrial application like automation technology.It is a self contained electrical device,that rotate parts of a machine with high efficiency and great precision.
 https://www.edgefx.in/servo-motor-types-and-working-principle/
+
+[23].PIR sensor allow to sense motion, almost always used to detect whether a human has moved in or out of the sensor range.PIR are basically made of pyro electric  sensor, which can detect levels of infrared radiation.
+
+
+[24]A switch that operates as an automatic control to prevent a mechanism or process from going beyond a prescribed limit.
+https://www.merriam-webster.com/dictionary/limit%20switch
+
