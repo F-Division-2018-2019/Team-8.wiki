@@ -172,12 +172,12 @@ Passive Infrared Sensor allow to sense motion,almost always used to detect wheth
 
 ##  14|2-Channel Relay:
  A Relay is defined as an electrically operated switch,there main use is controlling circuits by a low power signal.
-Features:Control signal,Rated load,Contact action time,Interface board,Equipment,Supported micro controls.
+Features:Control signal,Rated load,Contact action time,Interface board,Equipment,Supported micro controls.[25]
 ![](https://cdn.shopify.com/s/files/1/1546/3951/products/HTB1dWsLIVXXXXXzXXXXq6xXFXXXD_1024x1024.jpg?v=1527267787)
 
                                              fig 18. figure of two channel relay[18]
-## L298 Motor DRiver:
-The L298 driver is high voltage,high current dual ful bridge driver designed to accpept standard TTL logic levels and drive inductive loads such relays,solenoids,DC and stepping motors.Two enable inputs are provided to enable or disable device independently of the input signals.
+## 15|L298 Motor Driver:
+The L298 driver is high voltage,high current dual ful bridge driver designed to accpept standard TTL logic levels and drive inductive loads such relays,solenoids,DC and stepping motors.Two enable inputs are provided to enable or disable device independently of the input signals.[26]
 
 ![](https://cdn.instructables.com/F93/HPKM/ID2XEAO7/F93HPKMID2XEAO7.LARGE.jpg) 
 
@@ -262,8 +262,13 @@ https://www.elprocus.com/infrared-ir-sensor-circuit-and-working/
 https://www.edgefx.in/servo-motor-types-and-working-principle/
 
 [23].PIR sensor allow to sense motion, almost always used to detect whether a human has moved in or out of the sensor range.PIR are basically made of pyro electric  sensor, which can detect levels of infrared radiation.
+https://learn.adafruit.com/pir-passive-infrared-proximity-motion-sensor?view=all
 
-
-[24]A switch that operates as an automatic control to prevent a mechanism or process from going beyond a prescribed limit.
+[24].A switch that operates as an automatic control to prevent a mechanism or process from going beyond a prescribed limit.
 https://www.merriam-webster.com/dictionary/limit%20switch
 
+[25].A Relay is defined as electrically operated switch;their main use is controlling circuits by a low power signal.
+https://sites.google.com/site/summerfuelrobots/arduino-sensor-tutorials/2-channel-relay-module
+
+[26].L298motor Driver
+https://researchdesignlab.com/projects/L298MOTOR.pdf
