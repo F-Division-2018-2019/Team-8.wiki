@@ -78,10 +78,10 @@ ball bearing is a type of rolling about bearing that croses balls to maintain th
 ![](https://images-na.ssl-images-amazon.com/images/I/51glvCqw6kL._SX342_.jpg)
 
 
-## 3|Motors:
-A motor is a rotatory actuator that allows for precise control of angular position.It consists of a motor and sensor for feedback position.A drive is used to collect the feedback from the sensor to precisely control the position of motor.There are two types of motor,standard and continuous.The form we are using is continuous servo motor,it does not have a limit on its range motion,so insted of the having the in put signal determines which position the source should rotate to,it relates to the rotatory speed direction.
+## 3|servo Motors:
+A servo motor is a rotatory actuator that allows for precise control of angular position.It consists of a motor and sensor for feedback position.A drive is used to collect the feedback from the sensor to precisely control the position of motor.There are two types of servo motor,standard and continuous.The form we are using is continuous servo motor,it does not have a limit on its range motion,so insted of the having the in put signal determines which position the source should rotate to,it relates to the rotatory speed direction.
 
-![](http://www.goldmine-elec-products.com/images/GP21B.jpg)
+![](https://i.ytimg.com/vi/Lg93r3XaxWg/maxresdefault.jpg)
 
 
 
@@ -139,6 +139,9 @@ Circuit comprises the following components
 * LED
 
 ![](https://www.elprocus.com/wp-content/uploads/2015/01/IR-sensor-circuit-diagram-400x250.jpg)
+
+
+
 
 ![](https://www.elprocus.com/wp-content/uploads/2015/01/ir-sensor-300x245.jpg)
 
