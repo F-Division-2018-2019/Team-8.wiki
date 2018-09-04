@@ -40,19 +40,19 @@ sl.no|questions to client|questions helps to designer|Answer to question|
 ---------|---------|------------------|----------------------|--------|
 Transport|**|0|0|0|
 Look like lady bug|1|**|1|2|
-Operatable by everyone|1|0|**|1|
+Operable by everyone|1|0|**|1|
 
 # Rank the objective:
 
 1.it should look like lady bug
 
-2.operatable easily by every person
+2.operable easily by every person
 
 3.Easily transportable
 
 # PROBLEM DEFINATION VERSION 1.1:
 
-* newly launched insect museum is willing to make bug bot through which they can show audience basic features of various insects.That should look like lady bug,it should be easily operatable by common person and moreover it should be easily transportable from one place to another
+* newly launched insect museum is willing to make bug bot through which they can show audience basic features of various insects.That should look like lady bug,it should be easily operable by common person and moreover it should be easily transportable from one place to another
 
 # Identify the constraints:
 
@@ -66,7 +66,7 @@ Operatable by everyone|1|0|**|1|
 4.sensing limit
 
 # Problem definition version 1.2
-Newly launched insect museum is willing to make bug bot through which they can show audience basic features of various insects.That should look like lady bug,it should be easily operatable by common person and moreover it should be easily transportable from one place to another. The maximum size of the ladybug should be 8,8,8 inches and price limit of the ladybug should not exceed 4000/-Rs. The maximum weight of the ladybug should be less than 1kg and it should sense a person at 12cm around bug.
+Newly launched insect museum is willing to make bug bot through which they can show audience basic features of various insects.That should look like lady bug,it should be easily operable by common person and moreover it should be easily transportable from one place to another. The maximum size of the ladybug should be 8,8,8 inches and price limit of the ladybug should not exceed 4000/-Rs. The maximum weight of the ladybug should be less than 1kg and it should sense a person at 12cm around bug.
 
 # Establish Function:
 
@@ -77,5 +77,5 @@ Newly launched insect museum is willing to make bug bot through which they can s
 3.Bug should be movable
 
 # Problem definition version 1.3
-Newly launched insect museum is willing to make bug bot through which they can show audience basic features of various insects.That should look like lady bug,it should be easily operatable by common person and moreover it should be easily transportable from one place to another. The maximum size of the ladybug should be 8,8,8 inches and price limit of the ladybug should not exceed 4000/-Rs. The maximum weight of the ladybug should be less than 1kg and it should sense a person at 12cm around bug. The ladybug must be operated through mobile and the ladybug should be able to open its wings when the obstacle is front of it,bug should be movable.
+Newly launched insect museum is willing to make bug bot through which they can show audience basic features of various insects.That should look like lady bug,it should be easily operable by common person and moreover it should be easily transportable from one place to another. The maximum size of the ladybug should be 8,8,8 inches and price limit of the ladybug should not exceed 4000/-Rs. The maximum weight of the ladybug should be less than 1kg and it should sense a person at 12cm around bug. The ladybug must be operated through mobile and the ladybug should be able to open its wings when it detects obstacle and bug should be movable.
  
