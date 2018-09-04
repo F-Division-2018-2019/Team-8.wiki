@@ -147,6 +147,8 @@ Circuit comprises the following components
 
 
 
+##  12|TIR Sensor:
+
 
 
 ##  SOURCES:
