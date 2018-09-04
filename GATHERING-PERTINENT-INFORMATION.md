@@ -148,7 +148,7 @@ Circuit comprises the following components
 
 
 ##  12|PIR Sensor:
-    Passive Infrared Sensor allow to sense motion,almost always used to detect whether a human has moved in or out of the sensor range.PIR are bascically made of pyro electric sensor,which can detect levels of infrared radiation.
+Passive Infrared Sensor allow to sense motion,almost always used to detect whether a human has moved in or out of the sensor range.PIR are bascically made of pyro electric sensor,which can detect levels of infrared radiation.
 
 ![](https://www.dexterindustries.com/wp-content/uploads/2015/07/Grove-Motion-Sensor.jpg)
 
