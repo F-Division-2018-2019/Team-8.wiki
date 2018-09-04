@@ -41,7 +41,9 @@ sl.no|questions to client|questions helps to designer|Answer to question|
 Transport|**|0|0|0|
 Look like lady bug|1|**|1|2|
 Operatable by everyone|1|0|**|1|
+
 # Rank the objective:
+
 1.it should look like lady bug
 2.operatable easily by every person
 3.Easily transportable
