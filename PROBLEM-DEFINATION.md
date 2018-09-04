@@ -46,7 +46,7 @@ Operatable by everyone|1|0|**|1|
 2.operatable easily by every person
 3.Easily transportable
 
-### PROBLEM DEFINATION VERSION 1.1:
+# PROBLEM DEFINATION VERSION 1.1:
 
 * newly launched insect museum is willing to make bug bot through which they can show audience basic features of various insects.That should look like lady bug,it should be easily operatable by common person and moreover it should be easily transportable from one place to another
 
