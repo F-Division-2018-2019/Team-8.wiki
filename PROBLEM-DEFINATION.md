@@ -1,7 +1,7 @@
                                              PROBLEM DEFINATION
 
-1) DESIGNERS: Krishna,Prabhu,Karun,karthik
-2) CLIENTS:
+1) DESIGNERS: Krishna,Prabhu,Karun,karthikay
+2) CLIENTS:Sajeev sir
 3) USERS:
 
 ###  QUESTIONS TO CLIENT
@@ -32,7 +32,7 @@ Operatable by everyone|1|0|**|1|
 
 ### PROBLEM DEFINATION VERSION 1.1:
 
-* Design the bug bot for insect museum through which they can show audience basic features of various insects and it should be easily operatable by everyone,look like lady bug and easily transportable.
+* newly launched insect museum is willing to make bug bot through which they can show audience basic features of various insects.That should look like lady bug,it should be easily operatable by common person and moreover it should be easily transportable from one place to another
 
 
  
