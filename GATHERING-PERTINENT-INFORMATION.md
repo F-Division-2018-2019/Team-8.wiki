@@ -160,6 +160,9 @@ Passive Infrared Sensor allow to sense motion,almost always used to detect wheth
 Features:Control signal,Rated load,Contact action time,Interface board,Equipment,Supported micro controls.
 ![](https://cdn.shopify.com/s/files/1/1546/3951/products/HTB1dWsLIVXXXXXzXXXXq6xXFXXXD_1024x1024.jpg?v=1527267787)
 
+## L298 Motor DRiver:
+The L298 driver is high voltage,high current dual ful bridge driver designed to accpept standard TTL logic levels and drive inductive loads such relays,solenoids,DC and stepping motors.Two enable inputs are provided to enable or disable device independently of the input signals.
+![](https://cdn.instructables.com/F93/HPKM/ID2XEAO7/F93HPKMID2XEAO7.LARGE.jpg)
 ##  SOURCES:
 
 The sources are as follows
