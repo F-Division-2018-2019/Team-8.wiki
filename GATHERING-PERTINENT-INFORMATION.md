@@ -149,6 +149,7 @@ Circuit comprises the following components
 
 ##  12|TIR Sensor:
     Thermal Infrared Sensor reads surface temperatures of objects.It is a non-contact thermometer based on the MLX90614 Detecting the infrared radiation from an object,the sensor can read can object temperatures between -90F and 700F.The sensor has a high accuracy of 0.5C and a resolution of 0.02C.The Thermal Infrared Sensor reads both the ambient temperature and the surface temperature of the object that the sensor is pointed towards.
+
 ![](https://32414320wji53mwwch1u68ce-wpengine.netdna-ssl.com/wp-content/uploads/2011/05/TIR-Backside-2-300x215.jpg)
 
 ##  13|Limit Switch:
