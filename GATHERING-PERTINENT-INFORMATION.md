@@ -160,11 +160,16 @@ Passive Infrared Sensor allow to sense motion,almost always used to detect wheth
 
 ![](https://www.dexterindustries.com/wp-content/uploads/2015/07/Grove-Motion-Sensor.jpg)
 
+                                        fig 15. [15]
 
 
 ##  13|Limit Switch:
  A switch that operates as an automatic control to prevent a mechanism or process from going beyond a prescribed limit.
+
 ![](https://i.pinimg.com/originals/12/70/98/127098055415496beafe8046f2bf261a.jpg)
+ 
+                                          fig 16.[16]
+
 ##  14|2-Channel Relay:
  A Relay is defined as an electrically operated switch,there main use is controlling circuits by a low power signal.
 Features:Control signal,Rated load,Contact action time,Interface board,Equipment,Supported micro controls.
@@ -172,7 +177,11 @@ Features:Control signal,Rated load,Contact action time,Interface board,Equipment
 
 ## L298 Motor DRiver:
 The L298 driver is high voltage,high current dual ful bridge driver designed to accpept standard TTL logic levels and drive inductive loads such relays,solenoids,DC and stepping motors.Two enable inputs are provided to enable or disable device independently of the input signals.
+
 ![](https://cdn.instructables.com/F93/HPKM/ID2XEAO7/F93HPKMID2XEAO7.LARGE.jpg)
+
+                                      fig 17. [17]
+
 ##  SOURCES:
 
 The sources are as follows
