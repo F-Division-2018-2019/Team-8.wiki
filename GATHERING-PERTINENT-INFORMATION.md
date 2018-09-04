@@ -81,7 +81,7 @@ ball bearing is a type of rolling about bearing that croses balls to maintain th
                                 fig 6. figure of balll bearing [6]
 
 ## 3|servo Motors:
-A servo motor is a rotatory actuator that allows for precise control of angular position.It consists of a motor and sensor for feedback position.A drive is used to collect the feedback from the sensor to precisely control the position of motor.There are two types of servo motor,standard and continuous.The form we are using is continuous servo motor,it does not have a limit on its range motion,so insted of the having the in put signal determines which position the source should rotate to,it relates to the rotatory speed direction.
+A servo motor is a rotatory actuator that allows for precise control of angular position.It consists of a motor and sensor for feedback position.A drive is used to collect the feedback from the sensor to precisely control the position of motor.There are two types of servo motor,standard and continuous.The form we are using is continuous servo motor,it does not have a limit on its range motion,so insted of the having the in put signal determines which position the source should rotate to,it relates to the rotatory speed direction.[22]
 
 ![](https://i.ytimg.com/vi/Lg93r3XaxWg/maxresdefault.jpg)
 
@@ -130,7 +130,7 @@ Infrared Obstacles sensor has builtin IR transmitted and IR receiver that sends 
                                           fig 12. figure of obstacle detector sensor [12]
 
 ## 10|Arduino Uno:
-Auduino UNO  is an open source platform used for building electronics projects.Arduino consists of both a physical programmable circuit board or microcontroller and a piece of software,or INTEGRATED DEVELOPMENT ENVIRONMENT(IDE)that runs compputer,used to write and upload computer code to the physical board.arduino does not need a separate piece of hardware called programmer in order to load a new code onto the board insted usb cable is used.
+Auduino UNO  is an open source platform used for building electronics projects.Arduino consists of both a physical programmable circuit board or microcontroller and a piece of software,or INTEGRATED DEVELOPMENT ENVIRONMENT(IDE)that runs compputer,used to write and upload computer code to the physical board.arduino does not need a separate piece of hardware called programmer in order to load a new code onto the board insted usb cable is used.[20]
 
 ![](https://kitskart.com/wp-content/uploads/2017/09/Arduino-Uno-R3-1.jpg)
 
@@ -138,7 +138,7 @@ Auduino UNO  is an open source platform used for building electronics projects.A
 
 
 ## 11|IR SENSOR:
-An IR Sensor is an electronic device,that emits in order to sense some aspects of surrounding. An IR sensor can measure the heat of an object as well as detect the motion.These types of sensor measure only infrared radiation, rather than emitting it that is called as a passive IR Sensor.
+An IR Sensor is an electronic device,that emits in order to sense some aspects of surrounding. An IR sensor can measure the heat of an object as well as detect the motion.These types of sensor measure only infrared radiation, rather than emitting it that is called as a passive IR Sensor.[21]
 Circuit comprises the following components
 * LM358 IC 2 IR transmitter and receiver pair
 * Resistor of the range of kilo ohms
@@ -252,6 +252,11 @@ http://www.geeetech.com/wiki/index.php/2-Channel_Relay_module
 [19].This is the circuit called L298 motor driver is an integrated monolithic circuit in an multiwatt and powerSO20 packages.For this two enable inputs are provide to enable or disable device independently of the input signal.
 http://wiki.sunfounder.cc/index.php?title=Motor_Driver_Module-L298N
 
+[20].This is the circuit called Arduino Uno .Arduino consist of physical programmable circuit board and a piece of software or IDE.
+https://learn.sparkfun.com/tutorials/what-is-an-arduino
 
+[21].An Infrared Sensor is an electronic device,that emits in order to sense some aspects of the surroundings.An IR Sensor can measure the heat of an object as well as detect the motion.
+https://www.elprocus.com/infrared-ir-sensor-circuit-and-working/
 
-
+[22].An servo motor is high technology devices in the industrial application like automation technology.It is a self contained electrical device,that rotate parts of a machine with high efficiency and great precision.
+https://www.edgefx.in/servo-motor-types-and-working-principle/
