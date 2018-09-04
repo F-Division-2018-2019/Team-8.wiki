@@ -195,20 +195,19 @@ The sources are as follows
 * information about exiting products
 
 ## References:
-1] https://www.instructables.com/id/Lady-Buggy/
+1.It is the wifi enabled lady buggy which can be operated through ios devices.which needs only red button around the screen which acts as the remote to control it.   
+https://www.instructables.com/id/Lady-Buggy/
 
-2] https://www.instructables.com/id/BugBot/
+2.It is the simple lady bug bot which is able to move with the help of the vibration the motor which id experiencing the unbalanced weight at its ritation part.
+https://www.instructables.com/id/BugBot/
 
-3] https://www.instructables.com/id/How-to-Build-a-Robot-The-BeetleBot-v2-Revisite/
+3.This model of lady bug bot is able to move due to the rotation of the motor at the bottom of this model.
+ https://www.instructables.com/id/How-to-Build-a-Robot-The-BeetleBot-v2-Revisite/
 
-4] https://www.instructables.com/id/Make-a-Solar-Powered-Bug-Robot/
+4]This design of the bug bot uses the solar energy as its power supply and uses less electronic circuit.It is easy to design.
+ https://www.instructables.com/id/Make-a-Solar-Powered-Bug-Robot/
 
-*  https://www.youtube.com/watch?v=aAwIj4v-vbY
-* https://www.youtube.com/watch?v=ftqF8o0Z6d8
-* https://www.instructables.com/id/Lady-Buggy/
-* https://www.instructables.com/id/BugBot/
-* https://www.instructables.com/id/How-to-Build-a-Robot-The-BeetleBot-v2-Revisite/
-* https://www.instructables.com/id/Make-a-Solar-Powered-Bug-Robot/
+
 
 
 
