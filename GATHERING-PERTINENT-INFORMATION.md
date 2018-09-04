@@ -151,8 +151,9 @@ Circuit comprises the following components
     Thermal Infrared Sensor reads surface temperatures of objects.It is a non-contact thermometer based on the MLX90614 Detecting the infrared radiation from an object,the sensor can read can object temperatures between -90F and 700F.The sensor has a high accuracy of 0.5C and a resolution of 0.02C.The Thermal Infrared Sensor reads both the ambient temperature and the surface temperature of the object that the sensor is pointed towards.
 ![](https://32414320wji53mwwch1u68ce-wpengine.netdna-ssl.com/wp-content/uploads/2011/05/TIR-Backside-2-300x215.jpg)
 
-
-
+##  13|Limit Switch:
+ A switch that operates as an automatic control to prevent a mechanism or process from going beyond a prescribed limit.
+![](https://i.pinimg.com/originals/12/70/98/127098055415496beafe8046f2bf261a.jpg)
 
 
 ##  SOURCES:
