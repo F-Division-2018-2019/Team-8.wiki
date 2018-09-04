@@ -9,7 +9,7 @@ Robots are contributing in many of the fields.Among them this lady bug bot is al
 ##  1)WIFI ENABLED LADY BUGGY:
  ![](https://lh3.googleusercontent.com/taAH-M25U_624n81a0w_N0h4IXxcI19J8GZ_8RrW-DMLOrfE2-DDJ1a1Su0cKBSCzzkrLLc=s114)
       
-     fig 1 [1] (figure of wifi enabled lady buggy)                                
+     fig 1  figure of wifi enabled lady buggy [1]                                
   
  This is the Artificial lady bug designed by gzumwalt.This model is a wifi enabled device which can be controlled through ios device.It is unlocked under the portrait mode,which simply requires the red button around display for the forward,reverse and turning movement.To operate this device there is no need of extra knowledge.which can be operated by the 2 year old kid also.it has feature of modifying with other devices.This lady bug uses the html “canvas” element for graphics and canvas events like “touchstart”,”touchmove” and “touchend” for control of it through mobile.the one who has designed this lady bug also designed the software called “lady buggy” to operate it in both access point and wifi router mode.
 
@@ -18,7 +18,7 @@ Robots are contributing in many of the fields.Among them this lady bug bot is al
 ## 2)SIMPLE LADY BUG:
 ![](https://cdn.instructables.com/FZF/H8A8/J5CQBZRZ/FZFH8A8J5CQBZRZ.LARGE.jpg?auto=webp&width=717)
 
-                                            fig 2 [2] (figure of  simple lady bug)
+                                            fig 2 figure of  simple lady bug [2]
 
  This model is one of the simplest design of the bug bot.The basic idea of this model is when the motor experiences unbalanced  weight it starts to vibrate and due to this vibration the bug starts to move.In this model the motor experiencing the unbalanced weight at its rotating part is mounted on the wooden piece to which legs are attached and motor is connected to 9v battery.due to the vibration of the motor it start to move slowly.this is one of the basic feature of all the bug bots.
 
@@ -26,7 +26,7 @@ Robots are contributing in many of the fields.Among them this lady bug bot is al
 ## 3)BEETLE BOT:
 ![](https://lh6.googleusercontent.com/proxy/yIYXJrrqWiHbQkQEjSyP3FqJGwBdi7CQeYp9eqQXXFMPSdYr35Hv5TbHWbDfXA2YJ9K46rxovl0xFK5KJ0wFQDiQfm6Lg_ApongL6mQdFUlftmYZ2i502TAx0rfnKAOCHmCvB4e5fm0XYyM71dj3whpI4-agpPFAAA=w1200-h630-p-k-no-nu)
 
-                                            fig 3 [3] (figure of beetle bot)
+                                            fig 3 figure of beetle bot [3]
 
  This design of bug bot is very efficient and also easier model to build.The main function of this model is "It senses the obstacles" but it doesn't uses electronic sensors like "obstacle detecting sensor" to sense the obstacles instead it uses SPDT switch to avoid obstacles by reversing the opposite motor to pivote and free itself.Main feature of this model is cross anteena,through obstacles like chair won't be difficult for the bug bot.But incase if it has the v antenna it would be more difficult for the bot to make it free for obstacles like chair leg.This cross antenna helps to assemble the parts easily and switch that are closer will help in making soldering easier.And this also a cost effective model.
 
@@ -35,7 +35,7 @@ Robots are contributing in many of the fields.Among them this lady bug bot is al
 ## 4)SOLAR BUG BOT:   
   ![](https://cdn.instructables.com/FXK/T3SG/JCGK702B/FXKT3SGJCGK702B.LARGE.jpg?auto=webp&width=350)
 
-                       fig 4 [4] (figure of solar bug bot)
+                       fig 4 figure of solar bug bot [4]
   
    This model of bug bot is slight complicated deesign.it uses a solar energy as its power supply.in this model the designer has used the major componenets like Resistor(2.2 kilo ohm),capacitor(4700 micro farad)used to store the charge,2N3904 npn transistor,2N3906 pnp transistor,small solar cells,voltage trigger and vibration motor.In this model "solar engine" is the major part,which checks whether the capacitor is charged enough.when it is,it dumps all the power to the motor.then the motor starts to plusate due to this pusatory motion it starts moving.  
 
@@ -68,7 +68,7 @@ Robots are contributing in many of the fields.Among them this lady bug bot is al
 
 ![](https://eschooltoday.com/science/simple-machines/images/what-is-wheel-and-axle-kids.jpg)
 
-                                   fig.5 [5] (figure of axle wheel)
+                                   fig.5 figure of axle wheel [5]
 
 * wheel a circular frame hard material that may be solid,partly solid,or spoked and that is capable of turning on an ankle.As the wheel made controlled rotatory motion possible,it was of decisive importance in machine design.
 
@@ -78,21 +78,21 @@ ball bearing is a type of rolling about bearing that croses balls to maintain th
 
 ![](https://images-na.ssl-images-amazon.com/images/I/51glvCqw6kL._SX342_.jpg)
 
-                                fig 6. [6] (figure of balll bearing)
+                                fig 6. figure of balll bearing [6]
 
 ## 3|servo Motors:
 A servo motor is a rotatory actuator that allows for precise control of angular position.It consists of a motor and sensor for feedback position.A drive is used to collect the feedback from the sensor to precisely control the position of motor.There are two types of servo motor,standard and continuous.The form we are using is continuous servo motor,it does not have a limit on its range motion,so insted of the having the in put signal determines which position the source should rotate to,it relates to the rotatory speed direction.
 
 ![](https://i.ytimg.com/vi/Lg93r3XaxWg/maxresdefault.jpg)
 
-                                   fig 7.[7] (figure of servo motor)
+                                   fig 7. figure of servo motor [7]
  
 ## 4|Battery:
 lithium ion polymer battery are thin ,light and powerfull.The output ranges from 4.2v when completly charged to 3.2v.This battery has a capacity of 1200mAh for a total of 4.5wh.The batteries come preattached with a genuine 2-pin-JST-PH connector.It is used to run bug.
 
 ![](https://cdn.sparkfun.com//assets/parts/1/1/4/0/1/13813-01.jpg)
 
-                                          fig 8. [8]( figure of battery)
+                                          fig 8. figure of battery [8]
 
 
 ##  5|Slide switch:
@@ -105,20 +105,20 @@ Slide switches are mechanical switches using a slider that moves or slides from 
 
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTibzmQoBpad10px5ZJjCMvM6mEkdktrENnVTA3Utr6ruDCNZSp)
 
-                                             fig 9. [9] (figure of slide switch)
+                                             fig 9. figure of slide switch [9]
 
 ##  6|Gears:
 Gears are used for transmitting power from part of machine to another.If you connect two gears together and one has more teeth than other,second one has to turn round faster to keep up.This gear can be used for a bug model,as it will be helpful in moving the model.The main use of gear is to change the direction ,as the two gear mesh together ,the second one always turn in the opposite direction.So if the first one turns in clock wise another should turn in anti clock wise direction ,it can also increase the force.
 
 ![](https://www.picclickimg.com/d/l400/pict/162592519808_/26-Types-Plastic-Assorted-Gear-Set-for-DIY.jpg)
 
-                                           fig 10. [10] (figure of gears)
+                                           fig 10. figure of gears [10]
 
 ## 7|Micro USB extension cable:
 USB extension cable is usually used in connecting laptop or computer to other USB equipment and devices.It may include a digital camera , a scanner,a printer or may be another computer.A USB extension cable comes in different sizes and ranges.USB active extension cables contain electronics that regenerate the USB signal,it can be used in a regular USB cable in conjunction with an active cable as long as the regular cable is not more than 5 meters long. 
 ![](https://www.flyingtech.co.uk/sites/default/files/Product_images/FC%20USB%20Extension.jpg)
 
-                                        fig 11. [11] (figure of micro usb extension cable)
+                                        fig 11. figure of micro usb extension cable [11]
 
 ##  8|Chassis:
 It is the part of bug body which act as grip for body.
@@ -127,14 +127,14 @@ It is the part of bug body which act as grip for body.
 Infrared Obstacles sensor has builtin IR transmitted and IR receiver that sends out IR energy and looks for reflected IR energy to detect presence of any obstacle in front of the sensor module.the module has on board potentiometer that lets user adjust detection range.The has very good stable response even in ambient light or in dark ness
 ![](http://www.mpja.com/images/33024-large.jpg)
 
-                                          fig 12. [12] (figure of obstacle detector sensor)
+                                          fig 12. figure of obstacle detector sensor [12]
 
 ## 10|Arduino Uno:
 Auduino UNO  is an open source platform used for building electronics projects.Arduino consists of both a physical programmable circuit board or microcontroller and a piece of software,or INTEGRATED DEVELOPMENT ENVIRONMENT(IDE)that runs compputer,used to write and upload computer code to the physical board.arduino does not need a separate piece of hardware called programmer in order to load a new code onto the board insted usb cable is used.
 
 ![](https://kitskart.com/wp-content/uploads/2017/09/Arduino-Uno-R3-1.jpg)
 
-                                        fig 13. [13] (figure of arduino uno)
+                                        fig 13. figure of arduino uno [13]
 
 
 ## 11|IR SENSOR:
