@@ -20,6 +20,22 @@ sl.no|questions to client|questions helps to designer|Answer to question|
 10|Whether it should have the feature of flying?|function|No|
 11|Whether it should need special knowledge to operate it?|objective|No,It should be easily operatable by everyone|
 
+Obtain the information through basic survey and customer interaction and arrive at requirements 
+
+|observation and from lit.survey|requirements|
+|-------------------------------|------------|
+|1.Our team has visited many shops in order to make survey on different types required materials|           
+|2.Online survey was made to know the various types of existing solution in order to make lady bug| 
+|3.During our online survey we found out few videos on how to design lady bug|
+
+
+
+
+
+
+
+
+
 * priority among various objectives is set through a technique called pair-wise comparison chart(PCC).
 
  objective|Transport|Look like lady bug|Operatable by everyone|Credits|
