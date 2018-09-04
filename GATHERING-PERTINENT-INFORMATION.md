@@ -147,12 +147,12 @@ Circuit comprises the following components
 
 ![](https://www.elprocus.com/wp-content/uploads/2015/01/IR-sensor-circuit-diagram-400x250.jpg)
 
-                                         fig 14. [14] (circuit diagram of the IR sensor ) 
+                                         fig 14. circuit diagram of the IR sensor [14]
 
 
 ![](https://www.elprocus.com/wp-content/uploads/2015/01/ir-sensor-300x245.jpg)
 
-                                         fig 15. [15] (figure of IR sensor)
+                                         fig 15. figure of IR sensor [15]
 
 
 ##  12|PIR Sensor:
@@ -160,7 +160,7 @@ Passive Infrared Sensor allow to sense motion,almost always used to detect wheth
 
 ![](https://www.dexterindustries.com/wp-content/uploads/2015/07/Grove-Motion-Sensor.jpg)
 
-                                        fig 16. [16] (figure of PIR sensor)
+                                        fig 16. figure of PIR sensor [16]
 
 
 ##  13|Limit Switch:
@@ -168,20 +168,20 @@ Passive Infrared Sensor allow to sense motion,almost always used to detect wheth
 
 ![](https://i.pinimg.com/originals/12/70/98/127098055415496beafe8046f2bf261a.jpg)
  
-                                          fig 17.[17] (figure of limit switch)
+                                          fig 17. figure of limit switch[17]
 
 ##  14|2-Channel Relay:
  A Relay is defined as an electrically operated switch,there main use is controlling circuits by a low power signal.
 Features:Control signal,Rated load,Contact action time,Interface board,Equipment,Supported micro controls.
 ![](https://cdn.shopify.com/s/files/1/1546/3951/products/HTB1dWsLIVXXXXXzXXXXq6xXFXXXD_1024x1024.jpg?v=1527267787)
 
-                                             fig 18.[18] (figure of two channel relay)
+                                             fig 18. figure of two channel relay[18]
 ## L298 Motor DRiver:
 The L298 driver is high voltage,high current dual ful bridge driver designed to accpept standard TTL logic levels and drive inductive loads such relays,solenoids,DC and stepping motors.Two enable inputs are provided to enable or disable device independently of the input signals.
 
-![](https://cdn.instructables.com/F93/HPKM/ID2XEAO7/F93HPKMID2XEAO7.LARGE.jpg)
+![](https://cdn.instructables.com/F93/HPKM/ID2XEAO7/F93HPKMID2XEAO7.LARGE.jpg) 
 
-                                      fig 19. [19] (figure of L298 motor driver)
+                                      fig 19. figure of L298 motor driver [19]
 
 ##  SOURCES:
 
