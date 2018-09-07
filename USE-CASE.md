@@ -9,4 +9,6 @@
 
 # USE CASES:
 
+![](https://user-images.githubusercontent.com/42735455/45216964-0a3c7780-b2c0-11e8-9349-495168212769.JPG)
+
 
