@@ -9,7 +9,7 @@
 
 # USE CASE DIAGRAM:
 
-![](https://user-images.githubusercontent.com/42735455/45216964-0a3c7780-b2c0-11e8-9349-495168212769.JPG)
+![](https://user-images.githubusercontent.com/42735455/45251723-b6d23400-b368-11e8-9dd0-39d93c619a4a.JPG)
 
 
 # ![](https://user-images.githubusercontent.com/42696244/45217994-addb5700-b2c3-11e8-9450-d3f1e3e74b11.PNG)
