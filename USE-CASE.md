@@ -11,7 +11,7 @@
 ![](https://user-images.githubusercontent.com/42735455/45251723-b6d23400-b368-11e8-9dd0-39d93c619a4a.JPG)
 
 
-# ![](https://user-images.githubusercontent.com/42696244/45217994-addb5700-b2c3-11e8-9450-d3f1e3e74b11.PNG)
+![](https://user-images.githubusercontent.com/42696244/45217994-addb5700-b2c3-11e8-9450-d3f1e3e74b11.PNG)
 
 
 ## USE CASE TABLE 1:
@@ -36,7 +36,7 @@
 |                    |4.open the wings and starts waving|
 |5.user instructs to move away from obstacle|6.receives the instruction and move  back and closes the wings| 
 
-## Tabular Representation of black box
+## Tabular Representation of black box:
 
 |Inputs|Outputs|
 |------|-------|
