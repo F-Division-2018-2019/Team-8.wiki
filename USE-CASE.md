@@ -36,12 +36,14 @@
 |                    |4.open the wings and starts waving|
 |5.user instructs to move away from obstacle|6.receives the instruction and move  back and closes the wings| 
 
-## GLASS BOX:
+## Tabular Representation of black box
+
 |Inputs|Outputs|
 |------|-------|
 |1.power supply|1.Display|
 |2.Instruction to move|2.Movement of bot|
 |3.Rays reflected from obstacle|3.Open wings and wave|
 
+## GLASS BOX:
 
 ![](https://user-images.githubusercontent.com/42735455/45300141-2f80ee00-b52b-11e8-89b2-3b9fabe68e81.JPG)
