@@ -50,5 +50,5 @@
 
 ## GLASS BOX:
 
-![](https://user-images.githubusercontent.com/42735873/45357009-ae852d80-b5e2-11e8-8ef9-a4d2587feb13.JPG)
+![](https://user-images.githubusercontent.com/42735455/45358235-649e4680-b5e6-11e8-92de-5aafde171be6.JPG)
 
