@@ -45,9 +45,10 @@
 |2.Instruction to move|2.Movement of bot|
 |3.Rays reflected from obstacle|3.Open wings and wave|
 
+## BLACK BOX
+![](https://user-images.githubusercontent.com/42735873/45356802-ffe0ed00-b5e1-11e8-982d-d63d2e5eaa51.PNG)
+
 ## GLASS BOX:
 
 ![](https://user-images.githubusercontent.com/42735455/45300141-2f80ee00-b52b-11e8-89b2-3b9fabe68e81.JPG)
 
-## BLACK BOX
-![](https://user-images.githubusercontent.com/42735873/45356279-7f6dbc80-b5e0-11e8-9449-a06d797ef5c3.PNG)
