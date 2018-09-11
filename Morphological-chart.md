@@ -1,7 +1,7 @@
 # Morphological chart:
 |Function| Possible means | | |
 |--------|----------------|-|-|
-|1.User interface|mobile|hand|PC|
+|1.User interface|mobile|Remote|PC|
 |2.Open wings|Servo motor|wire|mobile |
 |3.Sensor|Force transducer|Limit  switch|visual aid|
 |4.Motion|Rotatory motor|Linear motor|Gears|
