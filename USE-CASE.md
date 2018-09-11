@@ -54,7 +54,7 @@
 
 # Morphological chart:
 
-|Function| Mean 1| Mean 2| Means 3|
+|Function| Mean 1| Mean 2| Mean 3|
 |--------|-------|-------|--------|
 |1.User interface|mobile|Remote|pc|
 |2.Open wings|Servo motor|wire|step motor|        
