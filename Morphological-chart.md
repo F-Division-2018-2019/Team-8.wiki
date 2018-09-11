@@ -6,7 +6,7 @@
 |                |* PC|
 |2.Open wings|* Servo motor|
 |             |* wire|
-|             |* mobile |
+|             |* step motor|
 |3.Sensor|* Force transducer|
 |         |* Limit  switch|
 |        |* visual aid|
