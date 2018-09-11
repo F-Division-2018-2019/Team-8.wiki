@@ -37,7 +37,7 @@
 |                    |4.open the wings and starts waving|
 |5.user instructs to move away from obstacle|6.receives the instruction and move  back and closes the wings| 
 
-## Tabular Representation of black box:
+## Tabular Representation of glass box:
 
 |Inputs|Outputs|
 |------|-------|
