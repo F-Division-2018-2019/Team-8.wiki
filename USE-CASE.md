@@ -13,6 +13,7 @@
 
 ![](https://user-images.githubusercontent.com/42696244/45217994-addb5700-b2c3-11e8-9450-d3f1e3e74b11.PNG)
 
+## FUNCTIONAL STRUCTURE:
 
 ## USE CASE TABLE 1:
 |user|machine|
