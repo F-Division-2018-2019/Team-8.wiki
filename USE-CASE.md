@@ -52,3 +52,20 @@
 
 ![](https://user-images.githubusercontent.com/42735455/45358235-649e4680-b5e6-11e8-92de-5aafde171be6.JPG)
 
+# Morphological chart:
+
+|Function| Possible means |
+|--------|----------------|
+|1.User interface|* mobile|
+|                |* Remote|
+|                |* PC|
+|2.Open wings|* Servo motor|
+|             |* wire|
+|             |* mobile |
+|3.Sensor|* Force transducer|
+|         |* Limit  switch|
+|        |* visual aid|
+|4.Motion|* Rotatory motor|
+|        |* Linear motor|
+|        |* Gears|
+
