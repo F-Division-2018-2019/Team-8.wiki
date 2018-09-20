@@ -62,7 +62,7 @@
 |4.Motion|Rotatory motor|Linear motor|Gears ![](https://lh3.googleusercontent.com/dUeS5n8Vn4CvDPdO5p78126jjLV0Z5Wb-b2M2NbN-TZgM1mA9vCnK8rJefjvEg6i03hqSg=s128)|
 |5.opening of shell|gears ![](https://lh3.googleusercontent.com/dUeS5n8Vn4CvDPdO5p78126jjLV0Z5Wb-b2M2NbN-TZgM1mA9vCnK8rJefjvEg6i03hqSg=s128)|motors ![](https://lh3.googleusercontent.com/ClQ_t5zbLERFYBWaSb_g8Ayf_pB8CjrosnYjShus8Nrwwct7Xj7cK1giung9y31pMzf_5p0=s85)|joints|
 |6.movements|wheels|vibrator|motor ![](https://lh3.googleusercontent.com/ClQ_t5zbLERFYBWaSb_g8Ayf_pB8CjrosnYjShus8Nrwwct7Xj7cK1giung9y31pMzf_5p0=s85)|
-|7.flapping of wings|step motor ![](https://lh3.googleusercontent.com/kmh18bhzNVxYIyEjs7uS2cZjiSUXhK8OvATVqjRplN3eiMq6OJ_Czo2yzEJPwhsFWLx_=s128)|servo motor ![](https://lh3.googleusercontent.com/jzM0BHPuu3mwsCoA3ozkQNBKjAXUbNF4le0Iw35gnRNtIUNEFUr_gBRwkfOc4Pz2LnWJVQ=s113)|pnumatic motor|
+|7.flapping of wings|step motor ![](https://lh3.googleusercontent.com/kmh18bhzNVxYIyEjs7uS2cZjiSUXhK8OvATVqjRplN3eiMq6OJ_Czo2yzEJPwhsFWLx_=s128)|servo motor ![](https://lh3.googleusercontent.com/jzM0BHPuu3mwsCoA3ozkQNBKjAXUbNF4le0Iw35gnRNtIUNEFUr_gBRwkfOc4Pz2LnWJVQ=s113)|pnumatic motor ![](https://lh3.googleusercontent.com/K_pAObatMHHbOiY9M4auKoWxIYmigKIfYts-oFm0Xvzkp-FuCxiQUL345X2n1hs5J9qCRXA=s85)|
 |8.closing wings|motors ![](https://lh3.googleusercontent.com/ClQ_t5zbLERFYBWaSb_g8Ayf_pB8CjrosnYjShus8Nrwwct7Xj7cK1giung9y31pMzf_5p0=s85)|joints|gears![](https://lh3.googleusercontent.com/dUeS5n8Vn4CvDPdO5p78126jjLV0Z5Wb-b2M2NbN-TZgM1mA9vCnK8rJefjvEg6i03hqSg=s128)|
 
 # conceptual design from the above chart
