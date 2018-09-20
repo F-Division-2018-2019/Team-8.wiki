@@ -59,11 +59,11 @@
 |1.User interface|mobile![](https://lh3.googleusercontent.com/ytTut_DPohBghuYPPUUg-JpaY382agxpTCuJziEYm6xIM2ecncH26xDQ1njMMdUdr-VmYQ=s85)|Remote ![](https://lh3.googleusercontent.com/QZwfL7wWFao0bEYdemwVqNxnLaI5fr9yaXVKH6k-47gLeabRDB5iMZwkMSZm8vFmqsCh=s126)|pc![](https://lh3.googleusercontent.com/Dr65ZRZy38WAsLwjr_jg0T7351u7XmZbM-k4wS8laHCuhNrIuPmrajFNrS7sN8wUzAsUwXo=s128)|
 |2.Open wings|Servo motor![](https://lh3.googleusercontent.com/jzM0BHPuu3mwsCoA3ozkQNBKjAXUbNF4le0Iw35gnRNtIUNEFUr_gBRwkfOc4Pz2LnWJVQ=s113)|gears![](https://lh3.googleusercontent.com/dUeS5n8Vn4CvDPdO5p78126jjLV0Z5Wb-b2M2NbN-TZgM1mA9vCnK8rJefjvEg6i03hqSg=s128)|step motor![](https://lh3.googleusercontent.com/kmh18bhzNVxYIyEjs7uS2cZjiSUXhK8OvATVqjRplN3eiMq6OJ_Czo2yzEJPwhsFWLx_=s128)|        
 |3.obstacle detection|IR sensor ![](https://lh3.googleusercontent.com/YXVRJcWbjQlC3VWfnUFP110ESyEYExX12OwmbFW7UZ9uquDve3gECGai1nuhlhDEZPR8OIk=s152)|PIR sensors ![](https://lh3.googleusercontent.com/BkPBN6URd1SY5HWZpvKdUXt6KO7rkjmxONgaLVnFeCEqBpFVVNBfwUiah4rF9foY4__rnw=s85)|obstacle detecting sensor ![](https://lh3.googleusercontent.com/uWYwZGCCUYqh3w8NqerPFW42ceIyq_DOeLqCAgLkVHjJ-DgR1oBVs-7mHCTYz-O_19gSSPE=s113)|
-|4.Motion|Rotatory motor|Linear motor|Gears|
-|5.opening of shell|gears|motors|joints|
+|4.Motion|Rotatory motor|Linear motor|Gears ![](https://lh3.googleusercontent.com/dUeS5n8Vn4CvDPdO5p78126jjLV0Z5Wb-b2M2NbN-TZgM1mA9vCnK8rJefjvEg6i03hqSg=s128)|
+|5.opening of shell|gears ![](https://lh3.googleusercontent.com/dUeS5n8Vn4CvDPdO5p78126jjLV0Z5Wb-b2M2NbN-TZgM1mA9vCnK8rJefjvEg6i03hqSg=s128)|motors|joints|
 |6.movements|wheels|vibrator|motor|
 |7.flapping of wings|step motor|servo motor|pnumatic motor|
-|8.closing wings|motors|joints|gears|
+|8.closing wings|motors|joints|gears![](https://lh3.googleusercontent.com/dUeS5n8Vn4CvDPdO5p78126jjLV0Z5Wb-b2M2NbN-TZgM1mA9vCnK8rJefjvEg6i03hqSg=s128)|
 
 # conceptual design from the above chart
 Concept 1. The lady bug is controlled by the user through mobile phone or remote or pc.
