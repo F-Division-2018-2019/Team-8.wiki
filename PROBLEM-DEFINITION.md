@@ -1,4 +1,4 @@
-                                             PROBLEM DEFINATION
+                                             PROBLEM DEFINITION
 
 1) DESIGNERS: Krishna,karaveeraprabhu,Karun,karthikay
 2) CLIENTS: Mr.Sanjeev
