@@ -58,8 +58,10 @@
 |--------|-------|-------|--------|
 |1.User interface|mobile|Remote|pc|
 |2.Open wings|Servo motor|wire|step motor|        
-|3.Sensor|Force transducer|Limit  switch| visual aid|
+|3.obstacle detection|IR sensor|PIR sensors|obstacle detecting sensor|
 |4.Motion|Rotatory motor|Linear motor|Gears|
+|5.opening of shell|gears|motors|joints|
+|6.
 
 # conceptual design from the above chart
 Concept 1. The lady bug is controlled by the user through mobile phone or remote or pc.
