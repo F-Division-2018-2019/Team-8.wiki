@@ -61,7 +61,9 @@
 |3.obstacle detection|IR sensor|PIR sensors|obstacle detecting sensor|
 |4.Motion|Rotatory motor|Linear motor|Gears|
 |5.opening of shell|gears|motors|joints|
-|6.
+|6.movements|wheels|vibrator|motor|
+|7.flapping of wings|step motor|servo motor|pnumatic motor|
+|8.closing wings|motors|joints|gears|
 
 # conceptual design from the above chart
 Concept 1. The lady bug is controlled by the user through mobile phone or remote or pc.
