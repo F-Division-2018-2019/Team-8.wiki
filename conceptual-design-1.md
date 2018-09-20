@@ -60,10 +60,10 @@
 |2.Open wings|Servo motor![](https://lh3.googleusercontent.com/jzM0BHPuu3mwsCoA3ozkQNBKjAXUbNF4le0Iw35gnRNtIUNEFUr_gBRwkfOc4Pz2LnWJVQ=s113)|gears![](https://lh3.googleusercontent.com/dUeS5n8Vn4CvDPdO5p78126jjLV0Z5Wb-b2M2NbN-TZgM1mA9vCnK8rJefjvEg6i03hqSg=s128)|step motor![](https://lh3.googleusercontent.com/kmh18bhzNVxYIyEjs7uS2cZjiSUXhK8OvATVqjRplN3eiMq6OJ_Czo2yzEJPwhsFWLx_=s128)|        
 |3.obstacle detection|IR sensor ![](https://lh3.googleusercontent.com/YXVRJcWbjQlC3VWfnUFP110ESyEYExX12OwmbFW7UZ9uquDve3gECGai1nuhlhDEZPR8OIk=s152)|PIR sensors ![](https://lh3.googleusercontent.com/BkPBN6URd1SY5HWZpvKdUXt6KO7rkjmxONgaLVnFeCEqBpFVVNBfwUiah4rF9foY4__rnw=s85)|obstacle detecting sensor ![](https://lh3.googleusercontent.com/uWYwZGCCUYqh3w8NqerPFW42ceIyq_DOeLqCAgLkVHjJ-DgR1oBVs-7mHCTYz-O_19gSSPE=s113)|
 |4.Motion|Rotatory motor|Linear motor|Gears ![](https://lh3.googleusercontent.com/dUeS5n8Vn4CvDPdO5p78126jjLV0Z5Wb-b2M2NbN-TZgM1mA9vCnK8rJefjvEg6i03hqSg=s128)|
-|5.opening of shell|gears ![](https://lh3.googleusercontent.com/dUeS5n8Vn4CvDPdO5p78126jjLV0Z5Wb-b2M2NbN-TZgM1mA9vCnK8rJefjvEg6i03hqSg=s128)|motors|joints|
-|6.movements|wheels|vibrator|motor|
+|5.opening of shell|gears ![](https://lh3.googleusercontent.com/dUeS5n8Vn4CvDPdO5p78126jjLV0Z5Wb-b2M2NbN-TZgM1mA9vCnK8rJefjvEg6i03hqSg=s128)|motors ![](https://lh3.googleusercontent.com/ClQ_t5zbLERFYBWaSb_g8Ayf_pB8CjrosnYjShus8Nrwwct7Xj7cK1giung9y31pMzf_5p0=s85)|joints|
+|6.movements|wheels|vibrator|motor ![](https://lh3.googleusercontent.com/ClQ_t5zbLERFYBWaSb_g8Ayf_pB8CjrosnYjShus8Nrwwct7Xj7cK1giung9y31pMzf_5p0=s85)|
 |7.flapping of wings|step motor ![](https://lh3.googleusercontent.com/kmh18bhzNVxYIyEjs7uS2cZjiSUXhK8OvATVqjRplN3eiMq6OJ_Czo2yzEJPwhsFWLx_=s128)|servo motor ![](https://lh3.googleusercontent.com/jzM0BHPuu3mwsCoA3ozkQNBKjAXUbNF4le0Iw35gnRNtIUNEFUr_gBRwkfOc4Pz2LnWJVQ=s113)|pnumatic motor|
-|8.closing wings|motors|joints|gears![](https://lh3.googleusercontent.com/dUeS5n8Vn4CvDPdO5p78126jjLV0Z5Wb-b2M2NbN-TZgM1mA9vCnK8rJefjvEg6i03hqSg=s128)|
+|8.closing wings|motors ![](https://lh3.googleusercontent.com/ClQ_t5zbLERFYBWaSb_g8Ayf_pB8CjrosnYjShus8Nrwwct7Xj7cK1giung9y31pMzf_5p0=s85)|joints|gears![](https://lh3.googleusercontent.com/dUeS5n8Vn4CvDPdO5p78126jjLV0Z5Wb-b2M2NbN-TZgM1mA9vCnK8rJefjvEg6i03hqSg=s128)|
 
 # conceptual design from the above chart
 Concept 1. The lady bug is controlled by the user through mobile phone or remote or pc.
