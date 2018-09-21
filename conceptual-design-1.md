@@ -76,12 +76,12 @@ Concept 4. The motion of lady bug is through rotatory motor or linear motor or g
 
 # Concept 1.
 
-(![20180921_161607](https://user-images.githubusercontent.com/42696244/45877154-8a7fd400-bdba-11e8-95e0-eca2a467bb3c.jpg))fig[1]
+![20180921_161607](https://user-images.githubusercontent.com/42696244/45877154-8a7fd400-bdba-11e8-95e0-eca2a467bb3c.jpg)fig[1]
 
 In this concept there is ladybug which is able to open its shell using motors and gears(help to lift the shell).
 Now the wings wave as we used metal wire which is bend in such a way that when the motor is rotated both the wings swap.
 
 # Concept 2.
-(![20180921_165639](https://user-images.githubusercontent.com/42696244/45878865-3bd53880-bdc0-11e8-98ca-31699d4efea9.jpg))fig[2]
+![20180921_165639](https://user-images.githubusercontent.com/42696244/45878865-3bd53880-bdc0-11e8-98ca-31699d4efea9.jpg) fig[2]
 
 In this concept we have used sticks,gears,metal wire and motor to wave the wings as shown in fig[2]
