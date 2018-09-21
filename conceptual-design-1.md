@@ -73,3 +73,4 @@ Concept 2. The lady bug can open its wings through servo motor or wire or step m
 Concept 3. The sensor that can be used in ladybug are force transducer or limit switch or visual aid.
 
 Concept 4. The motion of lady bug is through rotatory motor or linear motor or gears.
+(![20180921_161607](https://user-images.githubusercontent.com/42696244/45877154-8a7fd400-bdba-11e8-95e0-eca2a467bb3c.jpg))
