@@ -1,6 +1,6 @@
 ## product architecture
 # Sub function 1.
-![](https://user-images.githubusercontent.com/42735455/46025102-c510a600-c105-11e8-8bea-8b682a148141.JPG)
+![](https://user-images.githubusercontent.com/42735455/46029570-6fda9180-c111-11e8-8163-a2e3672a594c.JPG)
 
 ## Data flow:
 * Data flow between detection unit and movement is,it send the instruction to move away from the obstacle when it is 
