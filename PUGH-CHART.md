@@ -31,5 +31,5 @@ Justifications:
 |     1|Safety   |   0       |There is no harm to the client in using it|
 |      |Ease of Use| ++      |It is easy for the client to use|
 |      |Portability| ++      |The client can portable the model|
-|     |Use of standard parts|The parts used in the model are standard|
-|     |Cost                 |The cost is within the limit|
+|     |Use of standard parts|+     |The parts used in the model are standard|
+|     |Cost                 | ++    |The cost is within the limit|
