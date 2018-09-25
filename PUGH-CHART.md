@@ -13,11 +13,11 @@ Assign Weightage for the stated objectives
 
 |Objectives|Design Idea 1|Design Idea 2|Design Idea 3|Design Idea 4| 
 |----------|-------------|-------------|-------------|-------------|
-|Safety    |  ++          |   +        |Datum            |  -           |
+|Safety    |  0          |   0        |Datum            |  0           |
 |Ease of Use|   ++         |  +          |Datum        |    --         |
 |Portability|    ++        |  +           |Datum             |      --       |
 |Use of Standard Parts| + |    +         |Datum            |   --          |
 |Cost        |   ++        |    +         |Datum        |       --      |
-|+ Score     |          |             |             |             |
-|- Score     |           |             |             |             |
-|Total       |           |             |             |             |
+|+ Score     |   7       |      4       |             |     0       |
+|- Score     |    0       |       0      |             |    8         |
+|Total       |    7       |      4       |             |     8        |
