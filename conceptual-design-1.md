@@ -88,3 +88,6 @@ In this concept we have used sticks,gears,metal wire and motor to wave the wings
 (![20180922_214732](https://user-images.githubusercontent.com/42696244/45919384-145e9880-beb2-11e8-9a51-2050d2fbd272.jpg))fig[3]
 
 In this concept we have used motors,metal wire,gear,aurdino,battery,switch,belt.Here aurdino is used to control the speed of motor through wi-fi or bluetooth,and belt is used to move the model,gears are used to remove the shell.
+
+# concept 4.
+![](https://user-images.githubusercontent.com/42735873/46011575-e19be680-c0e3-11e8-90a8-e6a9e9053a12.PNG)
