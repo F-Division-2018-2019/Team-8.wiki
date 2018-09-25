@@ -23,7 +23,9 @@ Assign Weightage for the stated objectives
 |Total       |    7       |      4       |             |     8        |
 
 The Best Concept Selected is Design Idea 1.
+
 Justifications:
+
 |Design Idea NO.|Objective|Score Given|Justification|
 |---------------|---------|-----------|-------------|
 |     1|Safety   |   0       |There is no harm to the client in using it|
