@@ -23,12 +23,11 @@ Assign Weightage for the stated objectives
 |Total       |    7       |      4       |             |     8        |
 
 The Best Concept Selected is Design Idea 1.
-
 Justifications:
 |Design Idea NO.|Objective|Score Given|Justification|
 |---------------|---------|-----------|-------------|
-|     1         |Safety   |   0       |There is no harm to the client in using it|
-|               |Ease of Use| ++      |It is easy for the client to use|
-|               |Portability| ++      |The client can portable the model|
-|               |Use of standard parts|The parts used in the model are standard|
-|               |Cost                 |The cost is within the limit|
+|     1|Safety   |   0       |There is no harm to the client in using it|
+|      |Ease of Use| ++      |It is easy for the client to use|
+|      |Portability| ++      |The client can portable the model|
+|     |Use of standard parts|The parts used in the model are standard|
+|     |Cost                 |The cost is within the limit|
