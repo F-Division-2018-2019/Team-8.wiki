@@ -1,4 +1,4 @@
-## product architecture
+# Product architecture
 # Sub function 1.
 ![](https://user-images.githubusercontent.com/42735455/46029570-6fda9180-c111-11e8-8163-a2e3672a594c.JPG)
 
