@@ -16,7 +16,7 @@
 
 # Sub function 3.
 
-![snap](https://user-images.githubusercontent.com/42696244/46025567-ddcd8b80-c106-11e8-9c5e-c2036cf68156.PNG)
+![](https://user-images.githubusercontent.com/42735455/46151710-01224300-c28d-11e8-8e8f-7ae95312d643.JPG)
 
 Data interaction:-There is a data interaction in detection unit as user gives instruction to the model ,it takes instruction and starts detecting obstacles.
 
