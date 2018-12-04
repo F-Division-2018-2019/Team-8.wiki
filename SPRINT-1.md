@@ -20,3 +20,6 @@ FLOW CHART
 
  CIRCUIT DAIGRAM
 
+![capture](https://user-images.githubusercontent.com/42735873/49464549-29946380-f821-11e8-88ad-a2d745e7804a.png)
+
+
