@@ -12,3 +12,11 @@ Sl.No|Sprint No.|Date|Time|Name of the consumable|Specification and Quantity|
 8    |           |                 |                 |               |                  |
 9    |           |                 |                 |               |                  |
 10   |           |                 |                 |               |                  |
+
+
+FLOW CHART
+![3](https://user-images.githubusercontent.com/42735873/49464330-9fe49600-f820-11e8-8d80-1d1846752958.PNG)
+
+
+ CIRCUIT DAIGRAM
+
