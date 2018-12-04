@@ -1,10 +1,10 @@
  ### Bill Of Material
 
-Sl.No|Name Of Material|Material with which the parts is made up of|Description about part|Quality required|Fabricating process if needed|
+Sl.No|Sprint No.|Date|Time|Name of the consumable|Specification and Quantity|
 -----|-----------|-----------------|-----------------|---------------|------------------|
-1    |           |                 |                 |               |                  |
-2    |           |                 |                 |               |                  |
-3    |           |                 |                 |               |                  |
+1    |   1.        |  4/11/18               | 4:25                |Acrylic sheet               |  203mm D & 5mm T|                |
+2    |   2.       |     28/11/18            |  12:30               |  Acrylic sheet             |  40mm D & 4mm T |             |
+3    |   3.       |    28/11/18             |   12:30              |   Nuts & Bolts            |     2mm             |
 4    |           |                 |                 |               |                  |
 5    |           |                 |                 |               |                  |
 6    |           |                 |                 |               |                  |
