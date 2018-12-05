@@ -35,3 +35,4 @@ SPRINT BUILDING TEST
 ![76381d34-e78c-4505-be90-7cd312171fb5](https://user-images.githubusercontent.com/42691496/49505592-18d80200-f8a2-11e8-8bd2-8c13733af126.jpg))
 
 SPRINT TESTING
+[1.pptx](https://github.com/F-Division-2018-2019/Team-8/files/2649518/1.pptx)
