@@ -34,3 +34,7 @@ SPRINT BUILDING TEST
 ![86eb3da4-9f7b-47f2-9263-e0b50a408b8c](https://user-images.githubusercontent.com/42691496/49505581-11185d80-f8a2-11e8-9193-b8b985b97360.jpg))
 ![76381d34-e78c-4505-be90-7cd312171fb5](https://user-images.githubusercontent.com/42691496/49505592-18d80200-f8a2-11e8-8bd2-8c13733af126.jpg))
 
+## 3D MODEL:
+
+
+(![fly](https://user-images.githubusercontent.com/42696244/49534998-07661880-f8e9-11e8-82c2-54cb477d9575.PNG))
