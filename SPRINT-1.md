@@ -15,7 +15,8 @@ Sl.No|Sprint No.|Date|Time|Name of the consumable|Specification and Quantity|
 
 
 FLOW CHART
-![3](https://user-images.githubusercontent.com/42735873/49464330-9fe49600-f820-11e8-8d80-1d1846752958.PNG)
+![333](https://user-images.githubusercontent.com/42735873/49519048-1daead00-f8c6-11e8-8fa8-b1e8f400841a.PNG)
+
 
 
  CIRCUIT DIAGRAM
