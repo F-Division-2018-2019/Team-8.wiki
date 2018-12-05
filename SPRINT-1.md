@@ -34,6 +34,3 @@ SPRINT BUILDING TEST
 ![86eb3da4-9f7b-47f2-9263-e0b50a408b8c](https://user-images.githubusercontent.com/42691496/49505581-11185d80-f8a2-11e8-9193-b8b985b97360.jpg))
 ![76381d34-e78c-4505-be90-7cd312171fb5](https://user-images.githubusercontent.com/42691496/49505592-18d80200-f8a2-11e8-8bd2-8c13733af126.jpg))
 
-SPRINT TESTING
-[1.pptx](https://github.com/F-Division-2018-2019/Team-8/files/2649518/1.pptx)
-![capture](https://user-images.githubusercontent.com/42691496/49526942-dda3f600-f8d6-11e8-9a20-6a31a8c0455f.PNG)
