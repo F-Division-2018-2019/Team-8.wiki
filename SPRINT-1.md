@@ -1,4 +1,4 @@
- ### Bill Of Material
+### Bill Of Material
 
 Sl.No|Sprint No.|Date|Time|Name of the consumable|Specification and Quantity|
 -----|-----------|-----------------|-----------------|---------------|------------------|
@@ -26,6 +26,6 @@ FLOW CHART
 
 
 SPRINT BUILDING TEST
-
+![da75ff7c-3e19-4ec0-8e4d-d66624acdee1](https://user-images.githubusercontent.com/42691496/49505561-09f14f80-f8a2-11e8-98f8-d0afd7285fe4.jpg))
 
 
