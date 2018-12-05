@@ -7,9 +7,9 @@ Robots are contributing in many of the fields.Among them this lady bug bot is al
 
 ##  EXISTING SOLUTION FOR THE PROBLEM:
 ##  1)WIFI ENABLED LADY BUGGY:
- ![](https://lh3.googleusercontent.com/taAH-M25U_624n81a0w_N0h4IXxcI19J8GZ_8RrW-DMLOrfE2-DDJ1a1Su0cKBSCzzkrLLc=s114)
-      
-     fig 1  figure of wifi enabled lady buggy [1]                                
+
+![](https://lh3.googleusercontent.com/taAH-M25U_624n81a0w_N0h4IXxcI19J8GZ_8RrW-DMLOrfE2-DDJ1a1Su0cKBSCzzkrLLc=s114)
+ fig 1  figure of wifi enabled lady buggy [1]                                
   
  This is the Artificial lady bug designed by gzumwalt.This model is a wifi enabled device which can be controlled through ios device.It is unlocked under the portrait mode,which simply requires the red button around display for the forward,reverse and turning movement.To operate this device there is no need of extra knowledge.which can be operated by the 2 year old kid also.it has feature of modifying with other devices.This lady bug uses the html “canvas” element for graphics and canvas events like “touchstart”,”touchmove” and “touchend” for control of it through mobile.the one who has designed this lady bug also designed the software called “lady buggy” to operate it in both access point and wifi router mode.
 
