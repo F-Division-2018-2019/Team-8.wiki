@@ -21,6 +21,7 @@ FLOW CHART
 
 
  CIRCUIT DIAGRAM
+![capture-2](https://user-images.githubusercontent.com/42735873/49520082-8008ad00-f8c8-11e8-92d3-b18fc8aeed4a.png)
 
 
 
