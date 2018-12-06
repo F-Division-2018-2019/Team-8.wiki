@@ -5,7 +5,7 @@ Sl.No|Sprint No.|Date|Time|Name of the consumable|Specification and Quantity|
 1    |   1.        |  4/11/18               | 4:25                |Acrylic sheet               |  203mm D & 5mm T|                |
 2    |   2.       |     28/11/18            |  12:30               |  Acrylic sheet             |  40mm D & 4mm T |             |
 3    |   3.       |    28/11/18             |   12:30              |   Nuts & Bolts            |     2mm             |
-4    |           |                 |                 |               |                  |
+4    |    4.       |    28/11/18             |   4:00              |    Nuts & Bolts           |      4mm           |
 5    |           |                 |                 |               |                  |
 6    |           |                 |                 |               |                  |
 7    |           |                 |                 |               |                  |
