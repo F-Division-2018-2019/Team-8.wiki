@@ -68,3 +68,6 @@ This is 3d model of rim spokes.
 
 This is 3d model of chassis
 
+SPRINT TESTING:
+https://studio.youtube.com/channel/UCOugcMXyYmOf3uGQf1N_dpA
+
