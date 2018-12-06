@@ -14,13 +14,14 @@ Sl.No|Sprint No.|Date|Time|Name of the consumable|Specification and Quantity|
 10   |           |                 |                 |               |                  |
 
 
-FLOW CHART
+FLOW CHART:
 
 ![333](https://user-images.githubusercontent.com/42735873/49519048-1daead00-f8c6-11e8-8fa8-b1e8f400841a.PNG)
 
 
 
- CIRCUIT DIAGRAM
+ CIRCUIT DIAGRAM:
+
 ![capture-2](https://user-images.githubusercontent.com/42735873/49520082-8008ad00-f8c8-11e8-92d3-b18fc8aeed4a.png)
 
 
@@ -66,3 +67,7 @@ This is 3d model of rim spokes.
 
 
 This is 3d model of chassis.
+
+SPRINT TESTING:
+
+https://youtu.be/2qwluNOYaT
